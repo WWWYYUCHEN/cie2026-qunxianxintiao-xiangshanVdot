@@ -1,0 +1,20 @@
+{
+ "program": "4f3f6ec4267b6a6fd3133871f401d7bd9c2ceecdf07e939ac31d738c6df4958d",
+ "code": "3b567217721aab1b241974c582320f724ab6123c5d5176371d3f3576ee0c0dd4",
+ "name": "dmf2",
+ "geometry": [
+  256,
+  512,
+  256
+ ],
+ "full": true,
+ "prepacked": false,
+ "outputs": 65536,
+ "MAC": 33554432,
+ "reference": "a1a1d76da624b16ad88b43fcbfeb2fa466a524cf412618b74c40a90335f43b4a",
+ "steps": 16200234,
+ "packed_B": "e37acd40f110b22d9cbbe022d3a3270cf737228a4e9fc62d68fe9a371fa7a08d",
+ "C_expected": "3e64c2d69c22b99ebe2cbfd5bb65d6a00ad171c58d940e44d24eaacb6cf75809",
+ "actual": "3e64c2d69c22b99ebe2cbfd5bb65d6a00ad171c58d940e44d24eaacb6cf75809",
+ "mismatch": 0
+}

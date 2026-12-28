@@ -1,0 +1,32 @@
+[
+  {
+    "tag": "S9_E8Lane",
+    "extra_ff_per_pin": 0.0,
+    "worst": "IO",
+    "delay_ps": "633.45",
+    "start": "io_wide",
+    "end": "io_pair_0[10]",
+    "cap_viol": 0,
+    "slew_viol": 0,
+    "IR_ps": "-",
+    "RR_ps": "-",
+    "RO_ps": "-",
+    "IO_ps": "633.45",
+    "netlist_json_sha256": "7ff25d84cfbc567c92ab15147b3d28553feb78d0b2ec38b7a0fea0f85d16a987"
+  },
+  {
+    "tag": "S9_E8Lane",
+    "extra_ff_per_pin": 0.5,
+    "worst": "IO",
+    "delay_ps": "681.43",
+    "start": "io_wide",
+    "end": "io_pair_0[16]",
+    "cap_viol": 0,
+    "slew_viol": 0,
+    "IR_ps": "-",
+    "RR_ps": "-",
+    "RO_ps": "-",
+    "IO_ps": "681.43",
+    "netlist_json_sha256": "7ff25d84cfbc567c92ab15147b3d28553feb78d0b2ec38b7a0fea0f85d16a987"
+  }
+]

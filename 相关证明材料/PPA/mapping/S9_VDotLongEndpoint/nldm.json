@@ -1,0 +1,32 @@
+[
+  {
+    "tag": "S9_VDotLongEndpoint",
+    "extra_ff_per_pin": 0.0,
+    "worst": "RR",
+    "delay_ps": "354.20",
+    "start": "bit1320",
+    "end": "perfVec_1_issueTime[25].D",
+    "cap_viol": 0,
+    "slew_viol": 0,
+    "IR_ps": "309.92",
+    "RR_ps": "354.20",
+    "RO_ps": "151.97",
+    "IO_ps": "134.83",
+    "netlist_json_sha256": "138a4078f983b1aeff4c25f9f3c07fc2e65a14cb502557af27e4886aa4841eb0"
+  },
+  {
+    "tag": "S9_VDotLongEndpoint",
+    "extra_ff_per_pin": 0.5,
+    "worst": "RR",
+    "delay_ps": "383.53",
+    "start": "validVecThisFu_1",
+    "end": "io_out_bits_perfDebugInfo_renameTime[33].D",
+    "cap_viol": 0,
+    "slew_viol": 0,
+    "IR_ps": "340.69",
+    "RR_ps": "383.53",
+    "RO_ps": "153.84",
+    "IO_ps": "142.01",
+    "netlist_json_sha256": "138a4078f983b1aeff4c25f9f3c07fc2e65a14cb502557af27e4886aa4841eb0"
+  }
+]

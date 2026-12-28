@@ -1,0 +1,21 @@
+{
+  "program": "s9_edge",
+  "binaries": {},
+  "standalone_nemu": "PASS",
+  "legal": 352,
+  "traps": 0,
+  "signs": {
+    "ss": 88,
+    "su": 88,
+    "us": 88,
+    "uu": 88
+  },
+  "skips": 0,
+  "checked_returns": 352,
+  "accepted_slices": 608,
+  "forwarded": 0,
+  "equal_snapshots": 352,
+  "checked_last_snapshots": 352,
+  "rtl_difftest": "PASS",
+  "cycles": 117830
+}

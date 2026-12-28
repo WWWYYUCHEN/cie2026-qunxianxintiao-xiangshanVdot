@@ -1,0 +1,5 @@
+profile	experiment	program	N	formal	trial	saving	old_over_new	best_formal	best_trial	reference0	reference1	formal_speed	trial_speed	d0	d1	t0	t1	oldFU	newFU	oldH	newH	pairs	oldlate	newlate	old_gap	new_gap
+vv-m1-AC	stream	stream_vv	1	56.0	56.0	0.0	1.0	112.5	112.5	B	B	2.0089285714285716	2.0089285714285716	56	56	56	56	2.0	2.0	70	70	70	0	0	3.0	3.0
+vv-m2-AC	stream	stream_vv	2	64.5	64.5	0.0	1.0	158.0	158.0	B	B	2.449612403100775	2.449612403100775	66	63	66	63	3.0	3.0	50	50	70	0	0	3.0	3.0
+vv-m4-AC	stream	stream_vv	4	104.0	100.0	4.0	1.04	364.0	364.0	R	R	3.5	3.64	104	104	100	100	9.0	5.0	20	20	70	20	0	10.0	10.0
+vv-m8-AC	stream	stream_vv	8	172.5	168.5	4.0	1.0237388724035608	595.0	595.0	R	R	3.449275362318841	3.5311572700296736	172	173	168	169	17.75	13.75	0	0	70	0	0	16.0	16.0

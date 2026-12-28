@@ -1,0 +1,2 @@
+CHECKS issues=8660 tails=3980 product_buses=8630 errors=0
+C:\Users\ZKHC\VDOT-Lab\sign9\checks\rtltest\vimacu_tb.sv:119: $finish called at 88340000 (1ps)

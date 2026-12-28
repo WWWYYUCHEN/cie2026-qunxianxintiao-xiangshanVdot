@@ -1,0 +1,15 @@
+read_slang -D SYNTHESIS --top VIMacU ByteMaskTailGen.sv E8Lane.sv E8Reducer.sv MaskExtractor.sv Mgu.sv SharedMac64.sv UIntToContLow0s.sv UIntToContLow1s.sv VIMacSrcTypeModule.sv VIMacU.sv VecDataSplitModule.sv
+hierarchy -check -top VIMacU
+proc
+opt
+check -assert
+synth -flatten -noabc -top VIMacU
+dfflibmap -liberty nangate45.lib
+abc -liberty nangate45.lib -constr abc.constr
+clean
+delete t:$scopeinfo
+read_liberty -lib nangate45.lib
+check -assert -mapped
+tee -o stat.json stat -top VIMacU -liberty nangate45.lib -json
+stat -top VIMacU -liberty nangate45.lib
+write_json cells.json

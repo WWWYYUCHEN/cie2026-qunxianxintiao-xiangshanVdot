@@ -1,0 +1,30 @@
+{
+ "M": 256,
+ "K": 512,
+ "N": 256,
+ "MAC": 33554432,
+ "outputs": 65536,
+ "vl": 128,
+ "algorithm": "d",
+ "LMUL": "m8",
+ "prepacked": false,
+ "setup": 7441,
+ "compute": 1446169,
+ "text": "0427e02140d4391cb77edb1a177581014d23adb0206524acea3790357432c509",
+ "image": "9f82927452bcddafa2919ec7b91c2f1101a2663123468c1718e436172327623a",
+ "shared_code": "f117173b31e89f4d8608ef6814b887d94b38a326e39be1770d38c4e3680f4787",
+ "data": "d2f14e77f453836fbcfe5054c34625fc7cf1463cad2af1578472c508f602f723",
+ "expected": "3e64c2d69c22b99ebe2cbfd5bb65d6a00ad171c58d940e44d24eaacb6cf75809",
+ "assembly": "c5d4d706e8c466d7376ae2f354a6523e2e9c35239efbe2fb0b12d51521e2677b",
+ "begin": 2147483852,
+ "gemm": 2147483964,
+ "end": 2147484156,
+ "actual": 2148544512,
+ "pcs": [
+  2147484056,
+  2147484352,
+  2147484556,
+  2147484552
+ ],
+ "compiler": "11.4.0"
+}

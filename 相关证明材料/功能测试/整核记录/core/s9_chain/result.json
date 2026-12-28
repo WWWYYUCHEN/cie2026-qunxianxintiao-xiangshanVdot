@@ -1,0 +1,21 @@
+{
+  "program": "s9_chain",
+  "binaries": {},
+  "standalone_nemu": "PASS",
+  "legal": 156,
+  "traps": 0,
+  "signs": {
+    "ss": 48,
+    "su": 36,
+    "us": 36,
+    "uu": 36
+  },
+  "skips": 0,
+  "checked_returns": 156,
+  "accepted_slices": 546,
+  "forwarded": 93,
+  "equal_snapshots": 155,
+  "checked_last_snapshots": 155,
+  "rtl_difftest": "PASS",
+  "cycles": 9248
+}

@@ -1,0 +1,632 @@
+[
+ {
+  "profile": "vv-m1-AC",
+  "LMUL": "m1",
+  "N": 1,
+  "vl": 16,
+  "vt": 0,
+  "operation": "p001",
+  "case": 1,
+  "words": {
+   "D": 40,
+   "L": 43,
+   "Q": 45,
+   "R": 62,
+   "B": 48,
+   "M": 60,
+   "T": 53
+  },
+  "order": [
+   "E",
+   "T",
+   "M",
+   "B",
+   "R",
+   "Q",
+   "L",
+   "D"
+  ],
+  "old": "99313b7329b06b07420b437d8ff76aa3",
+  "expected": "99313b7329b06b07420b437d8ff698b3",
+  "events": {
+   "D": [
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "99313b7329b06b07420b437d8ff79687"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "99313b7329b06b07420b437d8ff74e0c"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "99313b7329b06b07420b437d8ff780d8"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "99313b7329b06b07420b437d8ff75147"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "99313b7329b06b07420b437d8ff6da94"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "99313b7329b06b07420b437d8ff6a5e9"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "99313b7329b06b07420b437d8ff6a32c"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "99313b7329b06b07420b437d8ff698b3"
+    }
+   ],
+   "L": [
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "99313b7329b06b07420b437d8ff79687"
+    },
+    {
+     "word": "ba88228b",
+     "vd": 5,
+     "result": "99313b7329b06b07420b437dffffb785"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "99313b7329b06b07420b437d8ff7c953"
+    },
+    {
+     "word": "be88228b",
+     "vd": 5,
+     "result": "99313b7329b06b07420b437dffff87f4"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "99313b7329b06b07420b437d8ff752a0"
+    },
+    {
+     "word": "be88228b",
+     "vd": 5,
+     "result": "99313b7329b06b07420b437dffff5349"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "99313b7329b06b07420b437d8ff74fe3"
+    },
+    {
+     "word": "be88228b",
+     "vd": 5,
+     "result": "99313b7329b06b07420b437dffff48d0"
+    }
+   ],
+   "Q": [
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "99313b7329b06b07420b437d8ff79687"
+    },
+    {
+     "word": "ba88228b",
+     "vd": 5,
+     "result": "99313b7329b06b07420b437dffffb785"
+    },
+    {
+     "word": "ba88230b",
+     "vd": 6,
+     "result": "99313b7329b06b07420b437d000032cc"
+    },
+    {
+     "word": "ba88238b",
+     "vd": 7,
+     "result": "99313b7329b06b07420b437dffffd06f"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "99313b7329b06b07420b437d8ff71fd4"
+    },
+    {
+     "word": "be88228b",
+     "vd": 5,
+     "result": "99313b7329b06b07420b437dffff82da"
+    },
+    {
+     "word": "be88230b",
+     "vd": 6,
+     "result": "99313b7329b06b07420b437d0000300f"
+    },
+    {
+     "word": "be88238b",
+     "vd": 7,
+     "result": "99313b7329b06b07420b437dffffc5f6"
+    }
+   ]
+  },
+  "bytes": 256
+ },
+ {
+  "profile": "vv-m2-AC",
+  "LMUL": "m2",
+  "N": 2,
+  "vl": 32,
+  "vt": 1,
+  "operation": "p002",
+  "case": 2,
+  "words": {
+   "D": 40,
+   "L": 44,
+   "Q": 46,
+   "R": 78,
+   "B": 54,
+   "M": 63,
+   "T": 66
+  },
+  "order": [
+   "E",
+   "D",
+   "L",
+   "Q",
+   "R",
+   "B",
+   "M",
+   "T"
+  ],
+  "old": "897c06057e9627005a1578cc65732927",
+  "expected": "897c06057e9627005a1578cc65748527",
+  "events": {
+   "D": [
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "897c06057e9627005a1578cc6573c433"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "897c06057e9627005a1578cc6573437e"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "897c06057e9627005a1578cc65734dc6"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "897c06057e9627005a1578cc65736337"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "897c06057e9627005a1578cc65734266"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "897c06057e9627005a1578cc6573119e"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "897c06057e9627005a1578cc65740d83"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "897c06057e9627005a1578cc65748527"
+    }
+   ],
+   "L": [
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "897c06057e9627005a1578cc6573c433"
+    },
+    {
+     "word": "ba88228b",
+     "vd": 5,
+     "result": "897c06057e9627005a1578ccffff7f4b"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "897c06057e9627005a1578cc6573ce7b"
+    },
+    {
+     "word": "be88228b",
+     "vd": 5,
+     "result": "897c06057e9627005a1578ccffff94bc"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "897c06057e9627005a1578cc6573adaa"
+    },
+    {
+     "word": "be88228b",
+     "vd": 5,
+     "result": "897c06057e9627005a1578ccffff63f4"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "897c06057e9627005a1578cc6574a98f"
+    },
+    {
+     "word": "be88228b",
+     "vd": 5,
+     "result": "897c06057e9627005a1578ccffffdb98"
+    }
+   ],
+   "Q": [
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "897c06057e9627005a1578cc6573c433"
+    },
+    {
+     "word": "ba88228b",
+     "vd": 5,
+     "result": "897c06057e9627005a1578ccffff7f4b"
+    },
+    {
+     "word": "ba88230b",
+     "vd": 6,
+     "result": "897c06057e9627005a1578cc00000a48"
+    },
+    {
+     "word": "ba88238b",
+     "vd": 7,
+     "result": "897c06057e9627005a1578cc00001571"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "897c06057e9627005a1578cc6573a362"
+    },
+    {
+     "word": "be88228b",
+     "vd": 5,
+     "result": "897c06057e9627005a1578ccffff4e83"
+    },
+    {
+     "word": "be88230b",
+     "vd": 6,
+     "result": "897c06057e9627005a1578cc0001062d"
+    },
+    {
+     "word": "be88238b",
+     "vd": 7,
+     "result": "897c06057e9627005a1578cc00008d15"
+    }
+   ]
+  },
+  "bytes": 512
+ },
+ {
+  "profile": "vv-m4-AC",
+  "LMUL": "m4",
+  "N": 4,
+  "vl": 64,
+  "vt": 2,
+  "operation": "p003",
+  "case": 3,
+  "words": {
+   "D": 40,
+   "L": 44,
+   "Q": 46,
+   "R": 78,
+   "M": 119
+  },
+  "order": [
+   "E",
+   "M",
+   "R",
+   "Q",
+   "L",
+   "D"
+  ],
+  "old": "91e5994b640a491a2ba1bcdb3c53cc2f",
+  "expected": "91e5994b640a491a2ba1bcdb3c552586",
+  "events": {
+   "D": [
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "91e5994b640a491a2ba1bcdb3c539a60"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "91e5994b640a491a2ba1bcdb3c53663d"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "91e5994b640a491a2ba1bcdb3c539141"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "91e5994b640a491a2ba1bcdb3c55025c"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "91e5994b640a491a2ba1bcdb3c548386"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "91e5994b640a491a2ba1bcdb3c53e5ee"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "91e5994b640a491a2ba1bcdb3c54c2ee"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "91e5994b640a491a2ba1bcdb3c552586"
+    }
+   ],
+   "L": [
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "91e5994b640a491a2ba1bcdb3c539a60"
+    },
+    {
+     "word": "ba88228b",
+     "vd": 5,
+     "result": "91e5994b640a491a2ba1bcdbffffcbdd"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "91e5994b640a491a2ba1bcdb3c53c564"
+    },
+    {
+     "word": "be88228b",
+     "vd": 5,
+     "result": "91e5994b640a491a2ba1bcdb00013cf8"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "91e5994b640a491a2ba1bcdb3c53468e"
+    },
+    {
+     "word": "be88228b",
+     "vd": 5,
+     "result": "91e5994b640a491a2ba1bcdb00009f60"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "91e5994b640a491a2ba1bcdb3c54238e"
+    },
+    {
+     "word": "be88228b",
+     "vd": 5,
+     "result": "91e5994b640a491a2ba1bcdb000101f8"
+    }
+   ],
+   "Q": [
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "91e5994b640a491a2ba1bcdb3c539a60"
+    },
+    {
+     "word": "ba88228b",
+     "vd": 5,
+     "result": "91e5994b640a491a2ba1bcdbffffcbdd"
+    },
+    {
+     "word": "ba88230b",
+     "vd": 6,
+     "result": "91e5994b640a491a2ba1bcdb00002b04"
+    },
+    {
+     "word": "ba88238b",
+     "vd": 7,
+     "result": "91e5994b640a491a2ba1bcdb0001711b"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "91e5994b640a491a2ba1bcdb3c531b8a"
+    },
+    {
+     "word": "be88228b",
+     "vd": 5,
+     "result": "91e5994b640a491a2ba1bcdbffff2e45"
+    },
+    {
+     "word": "be88230b",
+     "vd": 6,
+     "result": "91e5994b640a491a2ba1bcdb00010804"
+    },
+    {
+     "word": "be88238b",
+     "vd": 7,
+     "result": "91e5994b640a491a2ba1bcdb0001d3b3"
+    }
+   ]
+  },
+  "bytes": 1024
+ },
+ {
+  "profile": "vv-m8-AC",
+  "LMUL": "m8",
+  "N": 8,
+  "vl": 128,
+  "vt": 3,
+  "operation": "p004",
+  "case": 4,
+  "words": {
+   "D": 40,
+   "L": 44,
+   "Q": 46,
+   "R": 142,
+   "B": 128,
+   "M": 231
+  },
+  "order": [
+   "E",
+   "D",
+   "L",
+   "Q",
+   "R",
+   "B",
+   "M"
+  ],
+  "old": "d965eaf8ea776dd461d83383ee955bb3",
+  "expected": "d965eaf8ea776dd461d83383ee9b7292",
+  "events": {
+   "D": [
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "d965eaf8ea776dd461d83383ee963b7a"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "d965eaf8ea776dd461d83383ee95c66a"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "d965eaf8ea776dd461d83383ee956350"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "d965eaf8ea776dd461d83383ee96c589"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "d965eaf8ea776dd461d83383ee97f0cf"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "d965eaf8ea776dd461d83383ee996036"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "d965eaf8ea776dd461d83383ee9acd9f"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "d965eaf8ea776dd461d83383ee9b7292"
+    }
+   ],
+   "L": [
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "d965eaf8ea776dd461d83383ee963b7a"
+    },
+    {
+     "word": "ba88228b",
+     "vd": 5,
+     "result": "d965eaf8ea776dd461d83383ffff8af0"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "d965eaf8ea776dd461d83383ee95d860"
+    },
+    {
+     "word": "be88228b",
+     "vd": 5,
+     "result": "d965eaf8ea776dd461d833830000ed29"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "d965eaf8ea776dd461d83383ee9703a6"
+    },
+    {
+     "word": "be88228b",
+     "vd": 5,
+     "result": "d965eaf8ea776dd461d8338300025c90"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "d965eaf8ea776dd461d83383ee98710f"
+    },
+    {
+     "word": "be88228b",
+     "vd": 5,
+     "result": "d965eaf8ea776dd461d8338300030183"
+    }
+   ],
+   "Q": [
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "d965eaf8ea776dd461d83383ee963b7a"
+    },
+    {
+     "word": "ba88228b",
+     "vd": 5,
+     "result": "d965eaf8ea776dd461d83383ffff8af0"
+    },
+    {
+     "word": "ba88230b",
+     "vd": 6,
+     "result": "d965eaf8ea776dd461d83383ffff9ce6"
+    },
+    {
+     "word": "ba88238b",
+     "vd": 7,
+     "result": "d965eaf8ea776dd461d8338300016239"
+    },
+    {
+     "word": "be88220b",
+     "vd": 4,
+     "result": "d965eaf8ea776dd461d83383ee9766c0"
+    },
+    {
+     "word": "be88228b",
+     "vd": 5,
+     "result": "d965eaf8ea776dd461d833830000fa57"
+    },
+    {
+     "word": "be88230b",
+     "vd": 6,
+     "result": "d965eaf8ea776dd461d8338300010a4f"
+    },
+    {
+     "word": "be88238b",
+     "vd": 7,
+     "result": "d965eaf8ea776dd461d833830002072c"
+    }
+   ]
+  },
+  "bytes": 2048
+ }
+]

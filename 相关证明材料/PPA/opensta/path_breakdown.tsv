@@ -1,0 +1,5 @@
+mode	version	start	end	data_arrival_ns	setup_time_ns	period_ns	buffers	buffer_sum_ns
+wire	V2	Vimac.vimacs_1.sewS1_oneHot[0]	Vimac.vimacs_0.walOut_r[127]	4.976926	0.033764	5.010690	63	4.293421
+wire	S9	Vimac.vimacs_1.sewS1_oneHot[1]	Vimac.vimacs_1.walOut_r_1[127]	4.858874	0.033929	4.892803	58	4.042899
+nowire	V2	Vimac.vimacs_1.sewS1_oneHot[0]	Vimac.vimacs_1.walOut_r[127]	4.294448	0.033841	4.328289	1	0.035073
+nowire	S9	Vfma.vfmas_1.is_fp32_reg0	Vfma.vfmas_0.lshift_mask_valid_reg[1]	4.395431	0.031581	4.427011	2	0.080150

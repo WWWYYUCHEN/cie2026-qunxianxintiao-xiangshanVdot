@@ -1,0 +1,20 @@
+{
+ "program": "d95da4f3d392e36bacbfbec578eaa72a19e8481d7bb8cbdd04fa5ade82224f3d",
+ "code": "e996f001a57ee7a1835930608a130b5c67f43aaf36cb8b52d3df034c76a559ed",
+ "name": "dm2",
+ "geometry": [
+  256,
+  512,
+  256
+ ],
+ "full": true,
+ "prepacked": false,
+ "outputs": 65536,
+ "MAC": 33554432,
+ "reference": "a1a1d76da624b16ad88b43fcbfeb2fa466a524cf412618b74c40a90335f43b4a",
+ "steps": 4403754,
+ "packed_B": "e37acd40f110b22d9cbbe022d3a3270cf737228a4e9fc62d68fe9a371fa7a08d",
+ "C_expected": "3e64c2d69c22b99ebe2cbfd5bb65d6a00ad171c58d940e44d24eaacb6cf75809",
+ "actual": "3e64c2d69c22b99ebe2cbfd5bb65d6a00ad171c58d940e44d24eaacb6cf75809",
+ "mismatch": 0
+}

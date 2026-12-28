@@ -1,0 +1,49 @@
+{
+  "module": "VIMacU",
+  "unit_only": true,
+  "no_cpu_or_performance_claim": true,
+  "standard_verilator_icarus_byte_identical": true,
+  "standard_execution_opcodes": 396,
+  "sign_edges_in_standard": 86,
+  "ordinary_byte_pairs": {
+    "ss": 65536,
+    "su": 65536,
+    "us": 65536,
+    "uu": 65536
+  },
+  "summary": [
+    {
+      "suite": "standard",
+      "engine": "verilator",
+      "version": "Verilator 5.051 devel rev v5.050-294-gc81be029a (mod)",
+      "instructions": 3980,
+      "arithmetic_beats": 8660,
+      "product_buses": 8630,
+      "profile_count": 368,
+      "compare_mismatch": 0,
+      "pass": true
+    },
+    {
+      "suite": "standard",
+      "engine": "icarus",
+      "version": "Icarus Verilog version 12.0 (devel) (s20150603-1539-g2693dd32b)",
+      "instructions": 3980,
+      "arithmetic_beats": 8660,
+      "product_buses": 8630,
+      "profile_count": 368,
+      "compare_mismatch": 0,
+      "pass": true
+    },
+    {
+      "suite": "bytes",
+      "engine": "verilator",
+      "version": "Verilator 5.051 devel rev v5.050-294-gc81be029a (mod)",
+      "instructions": 17092,
+      "arithmetic_beats": 17900,
+      "product_buses": 17870,
+      "profile_count": 368,
+      "compare_mismatch": 0,
+      "pass": true
+    }
+  ]
+}

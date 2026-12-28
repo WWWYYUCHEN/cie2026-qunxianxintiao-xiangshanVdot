@@ -1,0 +1,11 @@
+{
+  "unit": "S9_VFEX0",
+  "area": 328517.182,
+  "old_area": 328401.472,
+  "repairs": 116,
+  "buffers": 0,
+  "same_connectivity_after_removing_buffers": true,
+  "old": "229d2e86e8e07bf8919dc5b9fa2024ecdbe7c86d4ad22905a6c201a9c83b92d4",
+  "netlist": "91cdd8f09bc6fc28270dccc0e62f37d2461aed8a53c7b10615721d4d01287cc5",
+  "load_guard_ff": 0.5
+}

@@ -1,0 +1,23 @@
+{
+  "name": "S9_E8Lane",
+  "group": "Sign9 module",
+  "top": "E8Lane",
+  "files": 1,
+  "area_um2": 1148.854,
+  "comb_area_um2": 1148.854,
+  "seq_area_um2": 0.0,
+  "kge": 1.44,
+  "total_cells": 941,
+  "comb_cells": 941,
+  "seq_ff": 0,
+  "abc_delay_ps": 605.04,
+  "abc_delay_ns": 0.605,
+  "elapsed_s": 1.03,
+  "yosys_version": "Yosys 0.68+136 (git sha1 c30457480-dirty, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)\",",
+  "pdk": "NangateOpenCellLibrary_typical (45nm, NAND2_X1=0.798 um2)",
+  "rtl_sha256": {
+    "E8Lane.sv": "1dfe1821afd174abf4f5d276446df8bba9f3cfe74c460c0ffa1a10bffa982e02"
+  },
+  "cells_json": "runs/S9_E8Lane/cells.json",
+  "netlist": "7ff25d84cfbc567c92ab15147b3d28553feb78d0b2ec38b7a0fea0f85d16a987"
+}

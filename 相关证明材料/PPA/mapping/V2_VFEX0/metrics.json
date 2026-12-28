@@ -1,0 +1,23 @@
+{
+  "name": "V2_VFEX0",
+  "group": "VFEX0 isolated ungated",
+  "top": "ExeUnit",
+  "files": 1,
+  "area_um2": 304814.986,
+  "comb_area_um2": 243998.608,
+  "seq_area_um2": 60816.378,
+  "kge": 381.974,
+  "total_cells": 230417,
+  "comb_cells": 216968,
+  "seq_ff": 13449,
+  "abc_delay_ps": 4241.45,
+  "abc_delay_ns": 4.2414,
+  "elapsed_s": 385.27,
+  "yosys_version": "Yosys 0.68+136 (git sha1 c30457480-dirty, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)\",",
+  "pdk": "NangateOpenCellLibrary_typical (45nm, NAND2_X1=0.798 um2)",
+  "rtl_sha256": {
+    "native_vfex0.sv": "26d61f8f0539edcc5d6c43f35f08dc6d5c9a1da1b880fe14963f3fb58d783eb5"
+  },
+  "cells_json": "runs/V2_VFEX0/cells.json",
+  "netlist": "2b23ef9fc4daef783e31e3426c57b2986e25639ca913344381ef9949f410d90b"
+}

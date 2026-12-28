@@ -1,0 +1,133 @@
+{
+  "tag": "VDOT",
+  "entries": {
+    "lat_vi": {
+      "directory": "bench",
+      "cli_dir": "cli-bench"
+    },
+    "lat_vs": {
+      "directory": "bench",
+      "cli_dir": "cli-bench"
+    },
+    "lat_vv": {
+      "directory": "bench",
+      "cli_dir": "cli-bench"
+    },
+    "lat_vx": {
+      "directory": "bench",
+      "cli_dir": "cli-bench"
+    },
+    "lat_wi": {
+      "directory": "bench",
+      "cli_dir": "cli-bench"
+    },
+    "lat_wv": {
+      "directory": "bench",
+      "cli_dir": "cli-bench"
+    },
+    "lat_wx": {
+      "directory": "bench",
+      "cli_dir": "cli-bench"
+    },
+    "seq_vv": {
+      "directory": "bench",
+      "cli_dir": "cli-bench"
+    },
+    "seq_vx": {
+      "directory": "bench",
+      "cli_dir": "cli-bench"
+    },
+    "seq_wi": {
+      "directory": "bench",
+      "cli_dir": "cli-bench"
+    },
+    "seq_wv": {
+      "directory": "bench",
+      "cli_dir": "cli-bench"
+    },
+    "stream_vv": {
+      "directory": "extra",
+      "cli_dir": "cli-extra"
+    },
+    "rev_lat_vi": {
+      "directory": "order",
+      "cli_dir": "cli-order"
+    },
+    "rev_lat_vs": {
+      "directory": "order",
+      "cli_dir": "cli-order"
+    },
+    "rev_lat_vv": {
+      "directory": "order",
+      "cli_dir": "cli-order"
+    },
+    "rev_lat_vx": {
+      "directory": "order",
+      "cli_dir": "cli-order"
+    },
+    "rev_lat_wi": {
+      "directory": "order",
+      "cli_dir": "cli-order"
+    },
+    "rev_lat_wv": {
+      "directory": "order",
+      "cli_dir": "cli-order"
+    },
+    "rev_lat_wx": {
+      "directory": "order",
+      "cli_dir": "cli-order"
+    },
+    "rev_seq_vv": {
+      "directory": "order",
+      "cli_dir": "cli-order"
+    },
+    "rev_seq_vx": {
+      "directory": "order",
+      "cli_dir": "cli-order"
+    },
+    "rev_seq_wi": {
+      "directory": "order",
+      "cli_dir": "cli-order"
+    },
+    "rev_seq_wv": {
+      "directory": "order",
+      "cli_dir": "cli-order"
+    },
+    "rev_stream_vv": {
+      "directory": "order",
+      "cli_dir": "cli-order"
+    },
+    "app_bias": {
+      "directory": "apps",
+      "cli_dir": "cli-apps"
+    },
+    "app_energy": {
+      "directory": "apps",
+      "cli_dir": "cli-apps"
+    },
+    "app_sum": {
+      "directory": "apps",
+      "cli_dir": "cli-apps"
+    },
+    "rr_fwd": {
+      "directory": "density",
+      "cli_dir": "cli-density"
+    },
+    "rr_rev": {
+      "directory": "density",
+      "cli_dir": "cli-density"
+    },
+    "swap_app_bias": {
+      "directory": "density",
+      "cli_dir": "cli-density"
+    },
+    "swap_app_energy": {
+      "directory": "density",
+      "cli_dir": "cli-density"
+    },
+    "swap_app_sum": {
+      "directory": "density",
+      "cli_dir": "cli-density"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "tag": "V2_VFEX0",
+    "extra_ff_per_pin": 0.0,
+    "worst": "RR",
+    "delay_ps": "4361.33",
+    "start": "Vimac.vimacs_0.sewS1_oneHot[0]",
+    "end": "Vimac.vimacs_1.walOut_r[127].D",
+    "cap_viol": 0,
+    "slew_viol": 0,
+    "IR_ps": "4320.61",
+    "RR_ps": "4361.33",
+    "RO_ps": "2550.55",
+    "IO_ps": "177.26",
+    "netlist_json_sha256": "0d07a7edeb8ebd4440cd41f3de3fb23753b1ce1cb31b9505d0b2ccd23292fa9f"
+  },
+  {
+    "tag": "V2_VFEX0",
+    "extra_ff_per_pin": 0.5,
+    "worst": "RR",
+    "delay_ps": "5073.41",
+    "start": "Vimac.vimacs_0.sewS1_oneHot[0]",
+    "end": "Vimac.vimacs_0.walOut_r[127].D",
+    "cap_viol": 0,
+    "slew_viol": 0,
+    "IR_ps": "4777.55",
+    "RR_ps": "5073.41",
+    "RO_ps": "2827.81",
+    "IO_ps": "194.11",
+    "netlist_json_sha256": "0d07a7edeb8ebd4440cd41f3de3fb23753b1ce1cb31b9505d0b2ccd23292fa9f"
+  }
+]

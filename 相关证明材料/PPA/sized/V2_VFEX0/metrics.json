@@ -1,0 +1,11 @@
+{
+  "unit": "V2_VFEX0",
+  "area": 304900.638,
+  "old_area": 304814.986,
+  "repairs": 83,
+  "buffers": 2,
+  "same_connectivity_after_removing_buffers": true,
+  "old": "2b23ef9fc4daef783e31e3426c57b2986e25639ca913344381ef9949f410d90b",
+  "netlist": "0d07a7edeb8ebd4440cd41f3de3fb23753b1ce1cb31b9505d0b2ccd23292fa9f",
+  "load_guard_ff": 0.5
+}

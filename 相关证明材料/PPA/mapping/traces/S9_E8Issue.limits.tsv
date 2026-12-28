@@ -1,0 +1,5 @@
+net	label	driver	sinks	load_ff	limit_ff	cap_violation	slew_violation
+10391	-	NOR4_X1/ZN	8	13.3850	10.4713	1	0
+10668	-	NOR4_X1/ZN	8	13.2659	10.4713	1	0
+10527	-	NOR4_X1/ZN	8	13.2659	10.4713	1	0
+10850	-	NOR4_X1/ZN	8	13.2659	10.4713	1	0

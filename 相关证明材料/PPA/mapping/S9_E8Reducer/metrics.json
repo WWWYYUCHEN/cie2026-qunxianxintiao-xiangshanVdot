@@ -1,0 +1,24 @@
+{
+  "name": "S9_E8Reducer",
+  "group": "Sign9 module",
+  "top": "E8Reducer",
+  "files": 2,
+  "area_um2": 16913.078,
+  "comb_area_um2": 8497.37,
+  "seq_area_um2": 8415.708,
+  "kge": 21.194,
+  "total_cells": 9072,
+  "comb_cells": 7332,
+  "seq_ff": 1740,
+  "abc_delay_ps": 2333.44,
+  "abc_delay_ns": 2.3334,
+  "elapsed_s": 5.0,
+  "yosys_version": "Yosys 0.68+136 (git sha1 c30457480-dirty, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)\",",
+  "pdk": "NangateOpenCellLibrary_typical (45nm, NAND2_X1=0.798 um2)",
+  "rtl_sha256": {
+    "E8Lane.sv": "1dfe1821afd174abf4f5d276446df8bba9f3cfe74c460c0ffa1a10bffa982e02",
+    "E8Reducer.sv": "ffbb56e1dda7f617ca1d0792d3af31ce86a59fee94467285e3911eb214204711"
+  },
+  "cells_json": "runs/S9_E8Reducer/cells.json",
+  "netlist": "6544d0b3f44172598afbaf6b86ef45b0ab79d6990791fddf09cb080bf0f0e08f"
+}

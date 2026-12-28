@@ -1,0 +1,32 @@
+[
+  {
+    "tag": "S9_E8Issue",
+    "extra_ff_per_pin": 0.0,
+    "worst": "RR",
+    "delay_ps": "1850.57",
+    "start": "_flushItself_T_1[4]",
+    "end": "q1_route_generation[3].D",
+    "cap_viol": 4,
+    "slew_viol": 0,
+    "IR_ps": "1785.80",
+    "RR_ps": "1850.57",
+    "RO_ps": "1840.53",
+    "IO_ps": "1775.52",
+    "netlist_json_sha256": "5eb43c3cf1f465bc941249b1c16feb51a01332f88132adcdd60da04a98f9b05b"
+  },
+  {
+    "tag": "S9_E8Issue",
+    "extra_ff_per_pin": 0.5,
+    "worst": "RO",
+    "delay_ps": "2086.29",
+    "start": "_flushItself_T_13[2]",
+    "end": "io_allow_0",
+    "cap_viol": 19,
+    "slew_viol": 0,
+    "IR_ps": "2019.66",
+    "RR_ps": "2083.30",
+    "RO_ps": "2086.29",
+    "IO_ps": "2015.06",
+    "netlist_json_sha256": "5eb43c3cf1f465bc941249b1c16feb51a01332f88132adcdd60da04a98f9b05b"
+  }
+]

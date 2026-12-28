@@ -1,0 +1,32 @@
+[
+  {
+    "tag": "S9_E8Reducer",
+    "extra_ff_per_pin": 0.0,
+    "worst": "RR",
+    "delay_ps": "2473.17",
+    "start": "banks_0.io_wide",
+    "end": "_GEN_6[31].D",
+    "cap_viol": 1,
+    "slew_viol": 0,
+    "IR_ps": "2358.53",
+    "RR_ps": "2473.17",
+    "RO_ps": "2440.56",
+    "IO_ps": "2325.93",
+    "netlist_json_sha256": "6544d0b3f44172598afbaf6b86ef45b0ab79d6990791fddf09cb080bf0f0e08f"
+  },
+  {
+    "tag": "S9_E8Reducer",
+    "extra_ff_per_pin": 0.5,
+    "worst": "RR",
+    "delay_ps": "2723.57",
+    "start": "p2_next_bits_r_route_slot[1]",
+    "end": "_GEN_6[31].D",
+    "cap_viol": 6,
+    "slew_viol": 0,
+    "IR_ps": "2570.39",
+    "RR_ps": "2723.57",
+    "RO_ps": "2690.82",
+    "IO_ps": "2537.65",
+    "netlist_json_sha256": "6544d0b3f44172598afbaf6b86ef45b0ab79d6990791fddf09cb080bf0f0e08f"
+  }
+]

@@ -1,0 +1,322 @@
+[
+  {
+    "case": 1,
+    "operation": "p001",
+    "profile": "vx-m1-OW",
+    "form": "vx",
+    "mode": "OW",
+    "LMUL": "m1",
+    "vl": 16,
+    "vt": 0,
+    "N": 1,
+    "latency": 2,
+    "warm": 2,
+    "keep": 5,
+    "repeat": 8,
+    "vd": 4,
+    "word": "ba85c20b",
+    "expected": "2394fbd8c1b2f3003ab8f9a600000012",
+    "returns": [
+      "2394fbd8c1b2f3003ab8f9a600000012",
+      "2394fbd8c1b2f3003ab8f9a600000012",
+      "2394fbd8c1b2f3003ab8f9a600000012",
+      "2394fbd8c1b2f3003ab8f9a600000012",
+      "2394fbd8c1b2f3003ab8f9a600000012",
+      "2394fbd8c1b2f3003ab8f9a600000012",
+      "2394fbd8c1b2f3003ab8f9a600000012",
+      "2394fbd8c1b2f3003ab8f9a600000012"
+    ],
+    "old": "2394fbd8c1b2f3003ab8f9a617276f91",
+    "order": [
+      "E",
+      "F",
+      "R",
+      "D"
+    ],
+    "arms": {
+      "D": 1,
+      "R": 4,
+      "F": 4
+    }
+  },
+  {
+    "case": 2,
+    "operation": "p002",
+    "profile": "vx-m1-AC",
+    "form": "vx",
+    "mode": "AC",
+    "LMUL": "m1",
+    "vl": 16,
+    "vt": 0,
+    "N": 1,
+    "latency": 2,
+    "warm": 2,
+    "keep": 5,
+    "repeat": 8,
+    "vd": 4,
+    "word": "be85c20b",
+    "expected": "d508c209a14b4e908a2e4686a665549b",
+    "returns": [
+      "d508c209a14b4e908a2e4686a6656cb9",
+      "d508c209a14b4e908a2e4686a6656947",
+      "d508c209a14b4e908a2e4686a66565d5",
+      "d508c209a14b4e908a2e4686a6656263",
+      "d508c209a14b4e908a2e4686a6655ef1",
+      "d508c209a14b4e908a2e4686a6655b7f",
+      "d508c209a14b4e908a2e4686a665580d",
+      "d508c209a14b4e908a2e4686a665549b"
+    ],
+    "old": "d508c209a14b4e908a2e4686a665702b",
+    "order": [
+      "E",
+      "D",
+      "R",
+      "F"
+    ],
+    "arms": {
+      "D": 1,
+      "R": 4,
+      "F": 4
+    }
+  },
+  {
+    "case": 3,
+    "operation": "p003",
+    "profile": "vx-m2-OW",
+    "form": "vx",
+    "mode": "OW",
+    "LMUL": "m2",
+    "vl": 32,
+    "vt": 1,
+    "N": 2,
+    "latency": 2,
+    "warm": 2,
+    "keep": 5,
+    "repeat": 8,
+    "vd": 4,
+    "word": "ba85c20b",
+    "expected": "c334280c7beafd3ba65b44cc00000213",
+    "returns": [
+      "c334280c7beafd3ba65b44cc00000213",
+      "c334280c7beafd3ba65b44cc00000213",
+      "c334280c7beafd3ba65b44cc00000213",
+      "c334280c7beafd3ba65b44cc00000213",
+      "c334280c7beafd3ba65b44cc00000213",
+      "c334280c7beafd3ba65b44cc00000213",
+      "c334280c7beafd3ba65b44cc00000213",
+      "c334280c7beafd3ba65b44cc00000213"
+    ],
+    "old": "c334280c7beafd3ba65b44cc210db861",
+    "order": [
+      "E",
+      "F",
+      "R",
+      "D"
+    ],
+    "arms": {
+      "D": 1,
+      "R": 6,
+      "F": 5
+    }
+  },
+  {
+    "case": 4,
+    "operation": "p004",
+    "profile": "vx-m2-AC",
+    "form": "vx",
+    "mode": "AC",
+    "LMUL": "m2",
+    "vl": 32,
+    "vt": 1,
+    "N": 2,
+    "latency": 2,
+    "warm": 2,
+    "keep": 5,
+    "repeat": 8,
+    "vd": 4,
+    "word": "be85c20b",
+    "expected": "73fc12ed6b87fc6cb8712194bd86b5a7",
+    "returns": [
+      "73fc12ed6b87fc6cb8712194bd868a18",
+      "73fc12ed6b87fc6cb8712194bd869051",
+      "73fc12ed6b87fc6cb8712194bd86968a",
+      "73fc12ed6b87fc6cb8712194bd869cc3",
+      "73fc12ed6b87fc6cb8712194bd86a2fc",
+      "73fc12ed6b87fc6cb8712194bd86a935",
+      "73fc12ed6b87fc6cb8712194bd86af6e",
+      "73fc12ed6b87fc6cb8712194bd86b5a7"
+    ],
+    "old": "73fc12ed6b87fc6cb8712194bd8683df",
+    "order": [
+      "E",
+      "D",
+      "R",
+      "F"
+    ],
+    "arms": {
+      "D": 1,
+      "R": 6,
+      "F": 5
+    }
+  },
+  {
+    "case": 5,
+    "operation": "p005",
+    "profile": "vx-m4-OW",
+    "form": "vx",
+    "mode": "OW",
+    "LMUL": "m4",
+    "vl": 64,
+    "vt": 2,
+    "N": 4,
+    "latency": 6,
+    "warm": 2,
+    "keep": 5,
+    "repeat": 8,
+    "vd": 4,
+    "word": "ba85c20b",
+    "expected": "c8f50c1a754cbddeec92a99bffffffd9",
+    "returns": [
+      "c8f50c1a754cbddeec92a99bffffffd9",
+      "c8f50c1a754cbddeec92a99bffffffd9",
+      "c8f50c1a754cbddeec92a99bffffffd9",
+      "c8f50c1a754cbddeec92a99bffffffd9",
+      "c8f50c1a754cbddeec92a99bffffffd9",
+      "c8f50c1a754cbddeec92a99bffffffd9",
+      "c8f50c1a754cbddeec92a99bffffffd9",
+      "c8f50c1a754cbddeec92a99bffffffd9"
+    ],
+    "old": "c8f50c1a754cbddeec92a99b93f3dffa",
+    "order": [
+      "E",
+      "F",
+      "R",
+      "D"
+    ],
+    "arms": {
+      "D": 1,
+      "R": 6,
+      "F": 5
+    }
+  },
+  {
+    "case": 6,
+    "operation": "p006",
+    "profile": "vx-m4-AC",
+    "form": "vx",
+    "mode": "AC",
+    "LMUL": "m4",
+    "vl": 64,
+    "vt": 2,
+    "N": 4,
+    "latency": 6,
+    "warm": 2,
+    "keep": 5,
+    "repeat": 8,
+    "vd": 4,
+    "word": "be85c20b",
+    "expected": "c481b859f2d9a3592c52afc6ff942788",
+    "returns": [
+      "c481b859f2d9a3592c52afc6ff943f28",
+      "c481b859f2d9a3592c52afc6ff943bc8",
+      "c481b859f2d9a3592c52afc6ff943868",
+      "c481b859f2d9a3592c52afc6ff943508",
+      "c481b859f2d9a3592c52afc6ff9431a8",
+      "c481b859f2d9a3592c52afc6ff942e48",
+      "c481b859f2d9a3592c52afc6ff942ae8",
+      "c481b859f2d9a3592c52afc6ff942788"
+    ],
+    "old": "c481b859f2d9a3592c52afc6ff944288",
+    "order": [
+      "E",
+      "D",
+      "R",
+      "F"
+    ],
+    "arms": {
+      "D": 1,
+      "R": 6,
+      "F": 5
+    }
+  },
+  {
+    "case": 7,
+    "operation": "p007",
+    "profile": "vx-m8-OW",
+    "form": "vx",
+    "mode": "OW",
+    "LMUL": "m8",
+    "vl": 128,
+    "vt": 3,
+    "N": 8,
+    "latency": 6,
+    "warm": 2,
+    "keep": 5,
+    "repeat": 8,
+    "vd": 4,
+    "word": "ba85c20b",
+    "expected": "afdd04bde1a8b8b10dae2a61fffffca6",
+    "returns": [
+      "afdd04bde1a8b8b10dae2a61fffffca6",
+      "afdd04bde1a8b8b10dae2a61fffffca6",
+      "afdd04bde1a8b8b10dae2a61fffffca6",
+      "afdd04bde1a8b8b10dae2a61fffffca6",
+      "afdd04bde1a8b8b10dae2a61fffffca6",
+      "afdd04bde1a8b8b10dae2a61fffffca6",
+      "afdd04bde1a8b8b10dae2a61fffffca6",
+      "afdd04bde1a8b8b10dae2a61fffffca6"
+    ],
+    "old": "afdd04bde1a8b8b10dae2a610267c366",
+    "order": [
+      "E",
+      "F",
+      "R",
+      "D"
+    ],
+    "arms": {
+      "D": 1,
+      "R": 14,
+      "F": 5
+    }
+  },
+  {
+    "case": 8,
+    "operation": "p008",
+    "profile": "vx-m8-AC",
+    "form": "vx",
+    "mode": "AC",
+    "LMUL": "m8",
+    "vl": 128,
+    "vt": 3,
+    "N": 8,
+    "latency": 6,
+    "warm": 2,
+    "keep": 5,
+    "repeat": 8,
+    "vd": 4,
+    "word": "be85c20b",
+    "expected": "ab75fd016f2ff2e75d4fc4223fb6c136",
+    "returns": [
+      "ab75fd016f2ff2e75d4fc4223fb6b494",
+      "ab75fd016f2ff2e75d4fc4223fb6b662",
+      "ab75fd016f2ff2e75d4fc4223fb6b830",
+      "ab75fd016f2ff2e75d4fc4223fb6b9fe",
+      "ab75fd016f2ff2e75d4fc4223fb6bbcc",
+      "ab75fd016f2ff2e75d4fc4223fb6bd9a",
+      "ab75fd016f2ff2e75d4fc4223fb6bf68",
+      "ab75fd016f2ff2e75d4fc4223fb6c136"
+    ],
+    "old": "ab75fd016f2ff2e75d4fc4223fb6b2c6",
+    "order": [
+      "E",
+      "D",
+      "R",
+      "F"
+    ],
+    "arms": {
+      "D": 1,
+      "R": 14,
+      "F": 5
+    }
+  }
+]

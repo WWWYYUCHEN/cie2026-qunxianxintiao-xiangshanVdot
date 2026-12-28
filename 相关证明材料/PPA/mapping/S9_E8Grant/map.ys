@@ -1,0 +1,15 @@
+read_slang -D SYNTHESIS --top E8Grant E8Grant.sv
+hierarchy -check -top E8Grant
+proc
+opt
+check -assert
+synth -flatten -noabc -top E8Grant
+dfflibmap -liberty nangate45.lib
+abc -liberty nangate45.lib -constr abc.constr
+clean
+delete t:$scopeinfo
+read_liberty -lib nangate45.lib
+check -assert -mapped
+tee -o stat.json stat -top E8Grant -liberty nangate45.lib -json
+stat -top E8Grant -liberty nangate45.lib
+write_json cells.json

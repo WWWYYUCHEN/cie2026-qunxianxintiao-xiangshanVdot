@@ -1,0 +1,51 @@
+ABC: WireLoad = "none"  Gates =   7332 ( 21.5 %)   Cap =  3.5 ff (  1.1 %)   Area =     8497.37 ( 92.9 %)   Delay =  2333.44 ps  (  8.1 %)               
+ABC: Path  0 --     281 : 0    1 pi        A =   0.00  Df =   9.0   -2.8 ps  S =  10.7 ps  Cin =  0.0 ff  Cout =   3.4 ff  Cmax =   0.0 ff  G =    0  
+ABC: Path  1 --    5852 : 1    5 BUF_X4    A =   1.86  Df =  35.1   -2.5 ps  S =  11.1 ps  Cin =  3.2 ff  Cout =  14.1 ff  Cmax = 242.3 ff  G =  420  
+ABC: Path  2 --    5853 : 1   10 BUF_X8    A =   3.46  Df =  61.5   -2.3 ps  S =  10.9 ps  Cin =  6.2 ff  Cout =  26.5 ff  Cmax = 484.0 ff  G =  405  
+ABC: Path  3 --    8130 : 2    1 OR2_X1    A =   1.06  Df = 102.3  -17.4 ps  S =   8.9 ps  Cin =  0.9 ff  Cout =   1.7 ff  Cmax =  60.6 ff  G =  176  
+ABC: Path  4 --    8131 : 4    3 OAI211_X1 A =   1.33  Df = 131.6  -13.2 ps  S =  32.0 ps  Cin =  1.6 ff  Cout =   4.2 ff  Cmax =  25.6 ff  G =  262  
+ABC: Path  5 --    8306 : 3    3 OR3_X1    A =   1.33  Df = 208.8  -17.1 ps  S =  15.8 ps  Cin =  0.9 ff  Cout =   4.1 ff  Cmax =  60.6 ff  G =  448  
+ABC: Path  6 --    8395 : 3    2 AND3_X1   A =   1.33  Df = 250.8   -5.3 ps  S =  13.8 ps  Cin =  0.9 ff  Cout =   3.3 ff  Cmax =  60.4 ff  G =  347  
+ABC: Path  7 --    8396 : 3    3 OR3_X2    A =   1.60  Df = 306.4  -12.4 ps  S =  12.9 ps  Cin =  1.6 ff  Cout =   4.1 ff  Cmax = 121.2 ff  G =  249  
+ABC: Path  8 --    8588 : 3    2 AND3_X1   A =   1.33  Df = 340.4   -0.6 ps  S =  12.2 ps  Cin =  0.9 ff  Cout =   2.5 ff  Cmax =  60.4 ff  G =  270  
+ABC: Path  9 --    8589 : 3    3 OR3_X1    A =   1.33  Df = 412.4  -18.6 ps  S =  16.5 ps  Cin =  0.9 ff  Cout =   4.9 ff  Cmax =  60.6 ff  G =  523  
+ABC: Path 10 --    8711 : 2    1 NAND2_X1  A =   0.80  Df = 432.3  -22.4 ps  S =  11.5 ps  Cin =  1.6 ff  Cout =   2.4 ff  Cmax =  59.4 ff  G =  151  
+ABC: Path 11 --    8712 : 2    1 XOR2_X1   A =   1.60  Df = 490.8   -7.4 ps  S =  34.2 ps  Cin =  2.3 ff  Cout =   4.5 ff  Cmax =  25.3 ff  G =  193  
+ABC: Path 12 --    8713 : 2    2 XOR2_X2   A =   2.39  Df = 549.7   -5.2 ps  S =  29.1 ps  Cin =  4.4 ff  Cout =   6.1 ff  Cmax =  50.5 ff  G =  138  
+ABC: Path 13 --    8715 : 2    2 XOR2_X2   A =   2.39  Df = 606.3   -2.1 ps  S =  28.0 ps  Cin =  4.4 ff  Cout =   5.7 ff  Cmax =  50.5 ff  G =  124  
+ABC: Path 14 --    8863 : 2    2 XNOR2_X2  A =   2.66  Df = 653.1   -3.8 ps  S =  24.2 ps  Cin =  4.3 ff  Cout =   5.8 ff  Cmax =  52.0 ff  G =  130  
+ABC: Path 15 --    8867 : 2    2 XNOR2_X2  A =   2.66  Df = 696.5   -0.7 ps  S =  24.6 ps  Cin =  4.3 ff  Cout =   6.1 ff  Cmax =  52.0 ff  G =  140  
+ABC: Path 16 --    8924 : 2    2 XOR2_X2   A =   2.39  Df = 755.1   -7.8 ps  S =  24.2 ps  Cin =  4.4 ff  Cout =   4.1 ff  Cmax =  50.5 ff  G =   90  
+ABC: Path 17 --    8925 : 2    2 XOR2_X1   A =   1.60  Df = 815.0   -8.3 ps  S =  31.8 ps  Cin =  2.3 ff  Cout =   3.8 ff  Cmax =  25.3 ff  G =  163  
+ABC: Path 18 --    8989 : 2    2 XNOR2_X1  A =   1.60  Df = 866.9   -2.5 ps  S =  38.8 ps  Cin =  2.3 ff  Cout =   6.1 ff  Cmax =  26.0 ff  G =  260  
+ABC: Path 19 --    8991 : 2    3 XOR2_X2   A =   2.39  Df = 927.5   -0.5 ps  S =  29.6 ps  Cin =  4.4 ff  Cout =   6.1 ff  Cmax =  50.5 ff  G =  135  
+ABC: Path 20 --    9016 : 2    2 XNOR2_X1  A =   1.60  Df = 977.7   -6.7 ps  S =  27.1 ps  Cin =  2.3 ff  Cout =   3.5 ff  Cmax =  26.0 ff  G =  145  
+ABC: Path 21 --    9018 : 2    2 XNOR2_X1  A =   1.60  Df =1032.3   -6.8 ps  S =  36.2 ps  Cin =  2.3 ff  Cout =   5.3 ff  Cmax =  26.0 ff  G =  219  
+ABC: Path 22 --    9042 : 3    3 OAI21_X2  A =   1.86  Df =1066.4  -12.0 ps  S =  24.9 ps  Cin =  3.1 ff  Cout =   5.5 ff  Cmax =  52.1 ff  G =  171  
+ABC: Path 23 --    9044 : 4    2 AOI211_X1 A =   1.33  Df =1177.1  -88.1 ps  S =  48.0 ps  Cin =  1.6 ff  Cout =   3.2 ff  Cmax =  14.5 ff  G =  204  
+ABC: Path 24 --    9045 : 6    3 OAI33_X1  A =   1.86  Df =1222.8  -20.9 ps  S =  86.4 ps  Cin =  1.5 ff  Cout =   5.5 ff  Cmax =  11.5 ff  G =  340  
+ABC: Path 25 --    9047 : 4    2 OAI211_X1 A =   1.33  Df =1262.4  -25.6 ps  S =  27.8 ps  Cin =  1.6 ff  Cout =   2.6 ff  Cmax =  25.6 ff  G =  161  
+ABC: Path 26 --    9048 : 3    2 AND3_X1   A =   1.33  Df =1311.5  -28.4 ps  S =  12.1 ps  Cin =  0.9 ff  Cout =   2.5 ff  Cmax =  60.4 ff  G =  275  
+ABC: Path 27 --    9049 : 6    3 OAI33_X1  A =   1.86  Df =1393.9  -47.7 ps  S =  86.4 ps  Cin =  1.5 ff  Cout =   5.5 ff  Cmax =  11.5 ff  G =  340  
+ABC: Path 28 --    9051 : 4    2 OAI211_X1 A =   1.33  Df =1428.8  -43.8 ps  S =  27.8 ps  Cin =  1.6 ff  Cout =   2.6 ff  Cmax =  25.6 ff  G =  161  
+ABC: Path 29 --    9052 : 3    2 AND3_X1   A =   1.33  Df =1475.1  -41.0 ps  S =  12.1 ps  Cin =  0.9 ff  Cout =   2.5 ff  Cmax =  60.4 ff  G =  275  
+ABC: Path 30 --    9053 : 6    3 OAI33_X1  A =   1.86  Df =1585.9 -117.1 ps  S =  86.4 ps  Cin =  1.5 ff  Cout =   5.5 ff  Cmax =  11.5 ff  G =  340  
+ABC: Path 31 --    9056 : 4    2 OAI211_X1 A =   1.33  Df =1620.8 -113.2 ps  S =  27.8 ps  Cin =  1.6 ff  Cout =   2.6 ff  Cmax =  25.6 ff  G =  161  
+ABC: Path 32 --    9057 : 3    2 AND3_X1   A =   1.33  Df =1668.4 -109.5 ps  S =  13.6 ps  Cin =  0.9 ff  Cout =   3.2 ff  Cmax =  60.4 ff  G =  352  
+ABC: Path 33 --    9058 : 6    3 OAI33_X1  A =   1.86  Df =1779.5 -185.3 ps  S =  86.4 ps  Cin =  1.5 ff  Cout =   5.5 ff  Cmax =  11.5 ff  G =  340  
+ABC: Path 34 --    9062 : 4    2 OAI211_X1 A =   1.33  Df =1814.4 -175.5 ps  S =  27.8 ps  Cin =  1.6 ff  Cout =   2.6 ff  Cmax =  25.6 ff  G =  161  
+ABC: Path 35 --    9063 : 3    2 AND3_X1   A =   1.33  Df =1862.0 -171.6 ps  S =  13.6 ps  Cin =  0.9 ff  Cout =   3.2 ff  Cmax =  60.4 ff  G =  352  
+ABC: Path 36 --    9064 : 6    2 OAI33_X1  A =   1.86  Df =1960.3 -238.0 ps  S =  73.8 ps  Cin =  1.5 ff  Cout =   3.9 ff  Cmax =  11.5 ff  G =  240  
+ABC: Path 37 --    9067 : 3    3 AOI21_X1  A =   1.06  Df =1997.1 -224.3 ps  S =  40.5 ps  Cin =  1.6 ff  Cout =   5.8 ff  Cmax =  25.3 ff  G =  360  
+ABC: Path 38 --    9069 : 5    1 OAI221_X1 A =   1.60  Df =2054.7 -244.3 ps  S =  35.5 ps  Cin =  1.6 ff  Cout =   1.7 ff  Cmax =  22.2 ff  G =  106  
+ABC: Path 39 --    9070 : 2    2 AND2_X2   A =   1.33  Df =2095.0 -247.6 ps  S =  11.4 ps  Cin =  1.6 ff  Cout =   5.8 ff  Cmax = 120.8 ff  G =  343  
+ABC: Path 40 --    9071 : 3    3 AOI21_X2  A =   1.86  Df =2113.4 -226.5 ps  S =  30.0 ps  Cin =  3.1 ff  Cout =   7.0 ff  Cmax =  50.7 ff  G =  216  
+ABC: Path 41 --    9073 : 4    2 AOI211_X2 A =   2.39  Df =2152.5 -246.2 ps  S =  36.5 ps  Cin =  3.1 ff  Cout =   3.2 ff  Cmax =  29.0 ff  G =  102  
+ABC: Path 42 --    9074 : 6    2 OAI33_X1  A =   1.86  Df =2192.5 -183.5 ps  S =  75.9 ps  Cin =  1.5 ff  Cout =   4.1 ff  Cmax =  11.5 ff  G =  261  
+ABC: Path 43 --    9075 : 3    1 OAI21_X1  A =   1.06  Df =2233.2 -195.4 ps  S =  22.5 ps  Cin =  1.6 ff  Cout =   2.2 ff  Cmax =  26.1 ff  G =  138  
+ABC: Path 44 --    9107 : 2    1 XNOR2_X1  A =   1.60  Df =2276.3 -197.0 ps  S =  19.1 ps  Cin =  2.3 ff  Cout =   1.6 ff  Cmax =  26.0 ff  G =   67  
+ABC: Path 45 --    9109 : 3    1 MUX2_X2   A =   2.39  Df =2333.4 -211.5 ps  S =  10.8 ps  Cin =  1.9 ff  Cout =   3.9 ff  Cmax = 120.8 ff  G =  203  
+ABC: Start-point = pi280 (\p2_next_bits_r_wide).  End-point = po159 (\io_longOut [31]).
+   Chip area for module '\E8Reducer': 16913.078000
+End of script. Logfile hash: c7c51a18cf
+Yosys 0.68+136 (git sha1 c30457480-dirty, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)

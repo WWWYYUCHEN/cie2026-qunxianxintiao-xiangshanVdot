@@ -1,0 +1,11 @@
+{
+  "variant": "V2",
+  "code": 0,
+  "ok": true,
+  "sha256": "c9e070be249d16857f39c198527338f373c5b4cad9b1f32d2554fc516d0e75c7",
+  "inputs": "0e81e328f52673df963b78bc39f258145640606a827eea9726badaca09237edb",
+  "sta": "9630070fdbcfd2a92a9d0dc6b6e5480f7be8e216b720f1fb32f447fb4cedc2ff",
+  "version": "2.0.17",
+  "mode": "nowire",
+  "max_rss_kib": 479512
+}

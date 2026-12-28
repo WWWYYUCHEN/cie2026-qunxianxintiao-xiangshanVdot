@@ -1,0 +1,5 @@
+mode	version	in_ports	out_ports	reg_count	tied_warnings	other_unconstrained	max_slew_violations	period_ns	critical	rr_ns	ir_ns	ro_ns	io_ns	hold_rr_ns	hold_ir_ns	start	end	setup_slack_ns	worst_min_slack_ns
+wire	V2	2147	1113	13449	125	0	0	5.01069	RR	5.01069	4.647637	2.755663	0.160826	0.080473	-0.006719	Vimac.vimacs_1.sewS1_oneHot[0]	Vimac.vimacs_0.walOut_r[127]	-0.64936	-0.006719
+wire	S9	2219	1113	16322	125	0	0	4.892803	RR	4.892803	4.614071	3.021624	0.230211	0.080473	-0.006719	Vimac.vimacs_1.sewS1_oneHot[1]	Vimac.vimacs_1.walOut_r_1[127]	-0.531473	-0.006719
+nowire	V2	2147	1113	13449	125	0	0	4.328289	RR	4.328289	4.29843	2.560028	0.146855	0.079836	-0.007452	Vimac.vimacs_1.sewS1_oneHot[0]	Vimac.vimacs_1.walOut_r[127]	0.033041	-0.007452
+nowire	S9	2219	1113	16322	125	0	0	4.427011	RR	4.427011	4.110473	2.770307	0.209164	0.079836	-0.007452	Vfma.vfmas_1.is_fp32_reg0	Vfma.vfmas_0.lshift_mask_valid_reg[1]	-0.065681	-0.007452

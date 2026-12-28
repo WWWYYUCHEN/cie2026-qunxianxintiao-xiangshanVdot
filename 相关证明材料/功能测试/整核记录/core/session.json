@@ -1,0 +1,86 @@
+[
+  {
+    "program": "s9_smoke",
+    "binaries": {},
+    "standalone_nemu": "PASS",
+    "legal": 82,
+    "traps": 0,
+    "signs": {
+      "ss": 22,
+      "su": 20,
+      "us": 20,
+      "uu": 20
+    },
+    "skips": 0,
+    "checked_returns": 82,
+    "accepted_slices": 274,
+    "forwarded": 0,
+    "equal_snapshots": 82,
+    "checked_last_snapshots": 82,
+    "rtl_difftest": "PASS",
+    "cycles": 33881
+  },
+  {
+    "program": "s9_edge",
+    "binaries": {},
+    "standalone_nemu": "PASS",
+    "legal": 352,
+    "traps": 0,
+    "signs": {
+      "ss": 88,
+      "su": 88,
+      "us": 88,
+      "uu": 88
+    },
+    "skips": 0,
+    "checked_returns": 352,
+    "accepted_slices": 608,
+    "forwarded": 0,
+    "equal_snapshots": 352,
+    "checked_last_snapshots": 352,
+    "rtl_difftest": "PASS",
+    "cycles": 117830
+  },
+  {
+    "program": "s9_immediate",
+    "binaries": {},
+    "standalone_nemu": "PASS",
+    "legal": 544,
+    "traps": 0,
+    "signs": {
+      "ss": 136,
+      "su": 136,
+      "us": 136,
+      "uu": 136
+    },
+    "skips": 0,
+    "checked_returns": 544,
+    "accepted_slices": 880,
+    "forwarded": 0,
+    "equal_snapshots": 544,
+    "checked_last_snapshots": 544,
+    "rtl_difftest": "PASS",
+    "cycles": 172987
+  },
+  {
+    "program": "s9_chain",
+    "binaries": {},
+    "standalone_nemu": "PASS",
+    "legal": 156,
+    "traps": 0,
+    "signs": {
+      "ss": 48,
+      "su": 36,
+      "us": 36,
+      "uu": 36
+    },
+    "skips": 0,
+    "checked_returns": 156,
+    "accepted_slices": 546,
+    "forwarded": 93,
+    "equal_snapshots": 155,
+    "checked_last_snapshots": 155,
+    "rtl_difftest": "PASS",
+    "cycles": 9248
+  }
+]

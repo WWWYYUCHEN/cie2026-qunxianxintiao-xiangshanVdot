@@ -1,0 +1,23 @@
+{
+  "name": "S9_E8Issue",
+  "group": "Sign9 module",
+  "top": "E8Issue",
+  "files": 1,
+  "area_um2": 23718.422,
+  "comb_area_um2": 21792.582,
+  "seq_area_um2": 1925.84,
+  "kge": 29.722,
+  "total_cells": 18609,
+  "comb_cells": 18247,
+  "seq_ff": 362,
+  "abc_delay_ps": 1714.2,
+  "abc_delay_ns": 1.7142,
+  "elapsed_s": 17.02,
+  "yosys_version": "Yosys 0.68+136 (git sha1 c30457480-dirty, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)\",",
+  "pdk": "NangateOpenCellLibrary_typical (45nm, NAND2_X1=0.798 um2)",
+  "rtl_sha256": {
+    "E8Issue.sv": "f24c81445d45eea12d9280a59960a4951c0a9fd1170a89be29afdc2b4b016d3a"
+  },
+  "cells_json": "runs/S9_E8Issue/cells.json",
+  "netlist": "5eb43c3cf1f465bc941249b1c16feb51a01332f88132adcdd60da04a98f9b05b"
+}

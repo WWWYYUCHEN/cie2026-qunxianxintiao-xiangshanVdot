@@ -1,0 +1,23 @@
+{
+  "name": "S9_E8Grant",
+  "group": "Sign9 module",
+  "top": "E8Grant",
+  "files": 1,
+  "area_um2": 3240.944,
+  "comb_area_um2": 1687.504,
+  "seq_area_um2": 1553.44,
+  "kge": 4.061,
+  "total_cells": 1777,
+  "comb_cells": 1485,
+  "seq_ff": 292,
+  "abc_delay_ps": 792.68,
+  "abc_delay_ns": 0.7927,
+  "elapsed_s": 1.41,
+  "yosys_version": "Yosys 0.68+136 (git sha1 c30457480-dirty, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)\",",
+  "pdk": "NangateOpenCellLibrary_typical (45nm, NAND2_X1=0.798 um2)",
+  "rtl_sha256": {
+    "E8Grant.sv": "cc3ef2506db48d592db5cf4149634b10a74df49535525ed6175b3bda1dd93ff9"
+  },
+  "cells_json": "runs/S9_E8Grant/cells.json",
+  "netlist": "d8173a4bcdc6da4d1bc85a89498571e3e9d40ecaa211ff6628b8fbc2a336bfff"
+}

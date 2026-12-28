@@ -1,0 +1,32 @@
+[
+  {
+    "tag": "S9_E8Grant",
+    "extra_ff_per_pin": 0.0,
+    "worst": "IR",
+    "delay_ps": "882.16",
+    "start": "io_route_slot[1]",
+    "end": "_GEN_3[16].D",
+    "cap_viol": 0,
+    "slew_viol": 0,
+    "IR_ps": "882.16",
+    "RR_ps": "845.74",
+    "RO_ps": "629.87",
+    "IO_ps": "666.29",
+    "netlist_json_sha256": "d8173a4bcdc6da4d1bc85a89498571e3e9d40ecaa211ff6628b8fbc2a336bfff"
+  },
+  {
+    "tag": "S9_E8Grant",
+    "extra_ff_per_pin": 0.5,
+    "worst": "IR",
+    "delay_ps": "946.96",
+    "start": "io_route_slot[1]",
+    "end": "_GEN_3[16].D",
+    "cap_viol": 0,
+    "slew_viol": 0,
+    "IR_ps": "946.96",
+    "RR_ps": "885.62",
+    "RO_ps": "664.27",
+    "IO_ps": "725.60",
+    "netlist_json_sha256": "d8173a4bcdc6da4d1bc85a89498571e3e9d40ecaa211ff6628b8fbc2a336bfff"
+  }
+]

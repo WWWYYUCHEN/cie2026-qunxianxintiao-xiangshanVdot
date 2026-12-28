@@ -1,0 +1,15 @@
+read_slang -D SYNTHESIS --top ExeUnit S9_vfex0.sv
+hierarchy -check -top ExeUnit
+proc
+opt
+check -assert
+synth -flatten -noabc -top ExeUnit
+dfflibmap -liberty nangate45.lib
+abc -liberty nangate45.lib -constr abc.constr
+clean
+delete t:$scopeinfo
+read_liberty -lib nangate45.lib
+check -assert -mapped
+tee -o stat.json stat -top ExeUnit -liberty nangate45.lib -json
+stat -top ExeUnit -liberty nangate45.lib
+write_json cells.json

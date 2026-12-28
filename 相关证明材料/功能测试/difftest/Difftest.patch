@@ -1,0 +1,72 @@
+--- a/src/test/csrc/difftest/difftest.cpp
++++ b/src/test/csrc/difftest/difftest.cpp
+@@ -15,6 +15,21 @@
+ ***************************************************************************************/
+ 
+ #include "difftest.h"
++
++#include <cstdio>
++#include <cstdlib>
++static FILE *xvdot_observation() {
++  static FILE *log = []() -> FILE * {
++    if (!std::getenv("XVDOT_OBSERVE")) return nullptr;
++    FILE *stream = std::fopen("commit.tsv", "w");
++    if (!stream) std::abort();
++    std::setvbuf(stream, nullptr, _IOLBF, 0);
++    std::fputs("cycle\tpc\tword\tskip\tfused\tvecwen\tv0wen\tvd\tvl\tvtype\thi\tlo\tcause\tref_step\tfirst_dest\trob\n", stream);
++    return stream;
++  }();
++  return log;
++}
++
+ #include "difftrace.h"
+ #include "dut.h"
+ #include "flash.h"
+@@ -472,6 +487,13 @@
+ }
+ 
+ void Difftest::do_exception() {
++
++  if (FILE *log = xvdot_observation()) {
++    std::fprintf(log, "%llu\t%016llx\t%08x\t0\t0\t0\t0\t0\t0\t0\t0\t0\t%u\tEXCEPTION\t0\t0\n",
++        (unsigned long long)dut->trap.cycleCnt,(unsigned long long)dut->event.exceptionPC,
++        (unsigned)dut->event.exceptionInst,(unsigned)dut->event.exception);
++  }
++
+   state->record_exception(dut->event.exceptionPC, dut->event.exceptionInst, dut->event.exception);
+   if (dut->event.exception == 12 || dut->event.exception == 13 || dut->event.exception == 15 ||
+       dut->event.exception == 20 || dut->event.exception == 21 || dut->event.exception == 23) {
+@@ -582,12 +604,33 @@
+   // MMIO accessing should not be a branch or jump, just +2/+4 to get the next pc
+   // to skip the checking of an instruction, just copy the reg state to reference design
+   if (dut->commit[i].skip || (DEBUG_MODE_SKIP(dut->commit[i].valid, dut->commit[i].pc, dut->commit[i].inst))) {
++
++    if (FILE *log = xvdot_observation()) {
++      std::fprintf(log, "%llu\t%016llx\t%08x\t1\t0\t0\t0\t0\t0\t0\t0\t0\t0\tSKIP\t0\t0\n",
++          (unsigned long long)dut->trap.cycleCnt, (unsigned long long)commit_pc, (unsigned)commit_instr);
++    }
+     // We use the physical register file to get wdata
+     proxy->skip_one(dut->commit[i].isRVC, (dut->commit[i].rfwen && dut->commit[i].wdest != 0), dut->commit[i].fpwen,
+                     dut->commit[i].vecwen, dut->commit[i].wdest, get_commit_data(i));
+     return 0;
+   }
+ 
++
++  if (FILE *log = xvdot_observation()) {
++    const auto &c = dut->commit[i];
++    // The first split uop may write a hidden broadcast or reduction
++    // temporary. Only the machine word names the architectural base vd.
++    const bool vector_word = ((commit_instr & 0xe000007fU) == 0xa000000bU) ||
++                             ((commit_instr & 0x7fU) == 0x57U);
++    const unsigned reg = vector_word ? ((commit_instr >> 7) & 31U) : (c.wdest & 31U);
++    std::fprintf(log, "%llu\t%016llx\t%08x\t%u\t%u\t%u\t%u\t%u\t%llu\t%llx\t%016llx\t%016llx\t0\tSTEP\t%u\t%u\n",
++        (unsigned long long)dut->trap.cycleCnt, (unsigned long long)commit_pc,
++        (unsigned)commit_instr, (unsigned)c.skip, (unsigned)c.nFused,
++        (unsigned)c.vecwen, (unsigned)c.v0wen, reg,
++        (unsigned long long)dut->vcsr.vl, (unsigned long long)dut->vcsr.vtype,
++        (unsigned long long)dut->regs_vec.value[reg * 2 + 1],
++        (unsigned long long)dut->regs_vec.value[reg * 2],(unsigned)c.wdest,(unsigned)c.robIdx);
++  }
+   // Default: single step exec
+   // when there's a fused instruction, let proxy execute more instructions.
+   for (int j = 0; j < dut->commit[i].nFused + 1; j++) {

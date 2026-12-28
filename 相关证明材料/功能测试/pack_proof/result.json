@@ -1,0 +1,34 @@
+{
+  "external": {
+    "mask": "0xfc00707f",
+    "count": 56,
+    "all_f7_f3_opcodes": 131072,
+    "with_vm": 112,
+    "per_form_mask": "0xe000707f",
+    "main_table_competitors": 28
+  },
+  "pack": {
+    "architectural_fields": 3584,
+    "raw": 56,
+    "native": 16,
+    "post_split": 396,
+    "register": 16,
+    "literal": 380,
+    "native_or_dummy_collision": 0,
+    "raw_post_intersection": 56,
+    "predicate_only_unreachable": [
+      "0x1cf",
+      "0x1df",
+      "0x1ef"
+    ],
+    "illegal_dummy": "0x1ff"
+  },
+  "product": {
+    "classes_checked": 544,
+    "register_pairs": 134742016,
+    "immediate_pairs": 16842752,
+    "x0_pairs": 526336,
+    "total": 152111104,
+    "checksum": "a36e4000"
+  }
+}

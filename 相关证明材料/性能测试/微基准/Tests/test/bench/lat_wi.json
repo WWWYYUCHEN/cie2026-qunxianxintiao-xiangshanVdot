@@ -1,0 +1,398 @@
+[
+ {
+  "case": 1,
+  "operation": "p001",
+  "profile": "wi-mf8-OW",
+  "form": "wi",
+  "mode": "OW",
+  "LMUL": "mf8",
+  "vl": 2,
+  "vt": 5,
+  "N": 1,
+  "latency": 2,
+  "warm": 2,
+  "keep": 5,
+  "repeat": 1,
+  "vd": 4,
+  "word": "ba8ee20b",
+  "expected": "f52b0ade6cd39913c35b12ecfffffcfd",
+  "returns": [
+   "f52b0ade6cd39913c35b12ecfffffcfd"
+  ],
+  "old": "f52b0ade6cd39913c35b12ecb7ea18a2",
+  "order": [
+   "E",
+   "D",
+   "R",
+   "F"
+  ],
+  "arms": {
+   "D": 1,
+   "R": 5,
+   "F": 5
+  }
+ },
+ {
+  "case": 2,
+  "operation": "p002",
+  "profile": "wi-mf8-AC",
+  "form": "wi",
+  "mode": "AC",
+  "LMUL": "mf8",
+  "vl": 2,
+  "vt": 5,
+  "N": 1,
+  "latency": 2,
+  "warm": 2,
+  "keep": 5,
+  "repeat": 1,
+  "vd": 4,
+  "word": "be8ee20b",
+  "expected": "638d9a1396d190ea97f5cc3d1464cd48",
+  "returns": [
+   "638d9a1396d190ea97f5cc3d1464cd48"
+  ],
+  "old": "638d9a1396d190ea97f5cc3d14640b8c",
+  "order": [
+   "E",
+   "F",
+   "R",
+   "D"
+  ],
+  "arms": {
+   "D": 1,
+   "R": 5,
+   "F": 5
+  }
+ },
+ {
+  "case": 3,
+  "operation": "p003",
+  "profile": "wi-mf4-OW",
+  "form": "wi",
+  "mode": "OW",
+  "LMUL": "mf4",
+  "vl": 4,
+  "vt": 6,
+  "N": 1,
+  "latency": 2,
+  "warm": 2,
+  "keep": 5,
+  "repeat": 1,
+  "vd": 4,
+  "word": "ba8ee20b",
+  "expected": "509d373e95f1954ef94ac6b10000c62d",
+  "returns": [
+   "509d373e95f1954ef94ac6b10000c62d"
+  ],
+  "old": "509d373e95f1954ef94ac6b1e2e452a6",
+  "order": [
+   "E",
+   "D",
+   "R",
+   "F"
+  ],
+  "arms": {
+   "D": 1,
+   "R": 5,
+   "F": 5
+  }
+ },
+ {
+  "case": 4,
+  "operation": "p004",
+  "profile": "wi-mf4-AC",
+  "form": "wi",
+  "mode": "AC",
+  "LMUL": "mf4",
+  "vl": 4,
+  "vt": 6,
+  "N": 1,
+  "latency": 2,
+  "warm": 2,
+  "keep": 5,
+  "repeat": 1,
+  "vd": 4,
+  "word": "be8ee20b",
+  "expected": "b8835621be46d1fdba71ba89bc661c0a",
+  "returns": [
+   "b8835621be46d1fdba71ba89bc661c0a"
+  ],
+  "old": "b8835621be46d1fdba71ba89bc66883d",
+  "order": [
+   "E",
+   "F",
+   "R",
+   "D"
+  ],
+  "arms": {
+   "D": 1,
+   "R": 5,
+   "F": 5
+  }
+ },
+ {
+  "case": 5,
+  "operation": "p005",
+  "profile": "wi-mf2-OW",
+  "form": "wi",
+  "mode": "OW",
+  "LMUL": "mf2",
+  "vl": 8,
+  "vt": 7,
+  "N": 1,
+  "latency": 2,
+  "warm": 2,
+  "keep": 5,
+  "repeat": 1,
+  "vd": 4,
+  "word": "ba8ee20b",
+  "expected": "a47899647e6722982d4184e60003356d",
+  "returns": [
+   "a47899647e6722982d4184e60003356d"
+  ],
+  "old": "a47899647e6722982d4184e62093f8d3",
+  "order": [
+   "E",
+   "D",
+   "R",
+   "F"
+  ],
+  "arms": {
+   "D": 1,
+   "R": 5,
+   "F": 5
+  }
+ },
+ {
+  "case": 6,
+  "operation": "p006",
+  "profile": "wi-mf2-AC",
+  "form": "wi",
+  "mode": "AC",
+  "LMUL": "mf2",
+  "vl": 8,
+  "vt": 7,
+  "N": 1,
+  "latency": 2,
+  "warm": 2,
+  "keep": 5,
+  "repeat": 1,
+  "vd": 4,
+  "word": "be8ee20b",
+  "expected": "1a43ac77b4c290bec4aa41ec1e9eb5c6",
+  "returns": [
+   "1a43ac77b4c290bec4aa41ec1e9eb5c6"
+  ],
+  "old": "1a43ac77b4c290bec4aa41ec1ea3a634",
+  "order": [
+   "E",
+   "F",
+   "R",
+   "D"
+  ],
+  "arms": {
+   "D": 1,
+   "R": 5,
+   "F": 5
+  }
+ },
+ {
+  "case": 7,
+  "operation": "p007",
+  "profile": "wi-m1-OW",
+  "form": "wi",
+  "mode": "OW",
+  "LMUL": "m1",
+  "vl": 16,
+  "vt": 0,
+  "N": 2,
+  "latency": 2,
+  "warm": 2,
+  "keep": 5,
+  "repeat": 1,
+  "vd": 4,
+  "word": "ba8ee20b",
+  "expected": "d8f3dff456e080118668e63e000653ac",
+  "returns": [
+   "d8f3dff456e080118668e63e000653ac"
+  ],
+  "old": "d8f3dff456e080118668e63e55e56682",
+  "order": [
+   "E",
+   "D",
+   "R",
+   "F"
+  ],
+  "arms": {
+   "D": 1,
+   "R": 5,
+   "F": 5
+  }
+ },
+ {
+  "case": 8,
+  "operation": "p008",
+  "profile": "wi-m1-AC",
+  "form": "wi",
+  "mode": "AC",
+  "LMUL": "m1",
+  "vl": 16,
+  "vt": 0,
+  "N": 2,
+  "latency": 2,
+  "warm": 2,
+  "keep": 5,
+  "repeat": 1,
+  "vd": 4,
+  "word": "be8ee20b",
+  "expected": "0ed3b7048ef4183909888709dca47f11",
+  "returns": [
+   "0ed3b7048ef4183909888709dca47f11"
+  ],
+  "old": "0ed3b7048ef4183909888709dca1f300",
+  "order": [
+   "E",
+   "F",
+   "R",
+   "D"
+  ],
+  "arms": {
+   "D": 1,
+   "R": 5,
+   "F": 5
+  }
+ },
+ {
+  "case": 9,
+  "operation": "p009",
+  "profile": "wi-m2-OW",
+  "form": "wi",
+  "mode": "OW",
+  "LMUL": "m2",
+  "vl": 32,
+  "vt": 1,
+  "N": 4,
+  "latency": 6,
+  "warm": 2,
+  "keep": 5,
+  "repeat": 1,
+  "vd": 4,
+  "word": "ba8ee20b",
+  "expected": "b552eeedd0687ac3abf4d5e40003f174",
+  "returns": [
+   "b552eeedd0687ac3abf4d5e40003f174"
+  ],
+  "old": "b552eeedd0687ac3abf4d5e4ca7145dd",
+  "order": [
+   "E",
+   "D",
+   "R",
+   "F"
+  ],
+  "arms": {
+   "D": 1,
+   "R": 8,
+   "F": 7
+  }
+ },
+ {
+  "case": 10,
+  "operation": "p010",
+  "profile": "wi-m2-AC",
+  "form": "wi",
+  "mode": "AC",
+  "LMUL": "m2",
+  "vl": 32,
+  "vt": 1,
+  "N": 4,
+  "latency": 6,
+  "warm": 2,
+  "keep": 5,
+  "repeat": 1,
+  "vd": 4,
+  "word": "be8ee20b",
+  "expected": "668dea917a47ec97f070611a39e7bbe8",
+  "returns": [
+   "668dea917a47ec97f070611a39e7bbe8"
+  ],
+  "old": "668dea917a47ec97f070611a39e36159",
+  "order": [
+   "E",
+   "F",
+   "R",
+   "D"
+  ],
+  "arms": {
+   "D": 1,
+   "R": 8,
+   "F": 7
+  }
+ },
+ {
+  "case": 11,
+  "operation": "p011",
+  "profile": "wi-m4-OW",
+  "form": "wi",
+  "mode": "OW",
+  "LMUL": "m4",
+  "vl": 64,
+  "vt": 2,
+  "N": 8,
+  "latency": 6,
+  "warm": 2,
+  "keep": 5,
+  "repeat": 1,
+  "vd": 4,
+  "word": "ba8ee20b",
+  "expected": "0f306cd8687fe1c57754e0bcfffae1ab",
+  "returns": [
+   "0f306cd8687fe1c57754e0bcfffae1ab"
+  ],
+  "old": "0f306cd8687fe1c57754e0bc3365945c",
+  "order": [
+   "E",
+   "D",
+   "R",
+   "F"
+  ],
+  "arms": {
+   "D": 1,
+   "R": 14,
+   "F": 7
+  }
+ },
+ {
+  "case": 12,
+  "operation": "p012",
+  "profile": "wi-m4-AC",
+  "form": "wi",
+  "mode": "AC",
+  "LMUL": "m4",
+  "vl": 64,
+  "vt": 2,
+  "N": 8,
+  "latency": 6,
+  "warm": 2,
+  "keep": 5,
+  "repeat": 1,
+  "vd": 4,
+  "word": "be8ee20b",
+  "expected": "5ffb237cfa9a694a96223ab07ce96a50",
+  "returns": [
+   "5ffb237cfa9a694a96223ab07ce96a50"
+  ],
+  "old": "5ffb237cfa9a694a96223ab07ce1b7f2",
+  "order": [
+   "E",
+   "F",
+   "R",
+   "D"
+  ],
+  "arms": {
+   "D": 1,
+   "R": 14,
+   "F": 7
+  }
+ }
+]

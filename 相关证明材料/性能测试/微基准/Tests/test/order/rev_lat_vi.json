@@ -1,0 +1,464 @@
+[
+  {
+    "case": 1,
+    "operation": "p001",
+    "profile": "vi-mf8-OW",
+    "form": "vi",
+    "mode": "OW",
+    "LMUL": "mf8",
+    "vl": 2,
+    "vt": 5,
+    "N": 1,
+    "latency": 2,
+    "warm": 2,
+    "keep": 5,
+    "repeat": 1,
+    "vd": 4,
+    "word": "ba8eb20b",
+    "expected": "c7e2ef39f7ce0135e9e040a7ffffffe5",
+    "returns": [
+      "c7e2ef39f7ce0135e9e040a7ffffffe5"
+    ],
+    "old": "c7e2ef39f7ce0135e9e040a77ba46f18",
+    "order": [
+      "E",
+      "F",
+      "R",
+      "D"
+    ],
+    "arms": {
+      "D": 1,
+      "R": 4,
+      "F": 4
+    }
+  },
+  {
+    "case": 2,
+    "operation": "p002",
+    "profile": "vi-mf8-AC",
+    "form": "vi",
+    "mode": "AC",
+    "LMUL": "mf8",
+    "vl": 2,
+    "vt": 5,
+    "N": 1,
+    "latency": 2,
+    "warm": 2,
+    "keep": 5,
+    "repeat": 1,
+    "vd": 4,
+    "word": "be8eb20b",
+    "expected": "a36ae40264703600384d4f393af3c33c",
+    "returns": [
+      "a36ae40264703600384d4f393af3c33c"
+    ],
+    "old": "a36ae40264703600384d4f393af3c375",
+    "order": [
+      "E",
+      "D",
+      "R",
+      "F"
+    ],
+    "arms": {
+      "D": 1,
+      "R": 4,
+      "F": 4
+    }
+  },
+  {
+    "case": 3,
+    "operation": "p003",
+    "profile": "vi-mf4-OW",
+    "form": "vi",
+    "mode": "OW",
+    "LMUL": "mf4",
+    "vl": 4,
+    "vt": 6,
+    "N": 1,
+    "latency": 2,
+    "warm": 2,
+    "keep": 5,
+    "repeat": 1,
+    "vd": 4,
+    "word": "ba8eb20b",
+    "expected": "0d333951f8a6df181193faf7fffffff4",
+    "returns": [
+      "0d333951f8a6df181193faf7fffffff4"
+    ],
+    "old": "0d333951f8a6df181193faf791ca3732",
+    "order": [
+      "E",
+      "F",
+      "R",
+      "D"
+    ],
+    "arms": {
+      "D": 1,
+      "R": 4,
+      "F": 4
+    }
+  },
+  {
+    "case": 4,
+    "operation": "p004",
+    "profile": "vi-mf4-AC",
+    "form": "vi",
+    "mode": "AC",
+    "LMUL": "mf4",
+    "vl": 4,
+    "vt": 6,
+    "N": 1,
+    "latency": 2,
+    "warm": 2,
+    "keep": 5,
+    "repeat": 1,
+    "vd": 4,
+    "word": "be8eb20b",
+    "expected": "29b54df02d6dc42df668ad4b0caa13a0",
+    "returns": [
+      "29b54df02d6dc42df668ad4b0caa13a0"
+    ],
+    "old": "29b54df02d6dc42df668ad4b0caa1403",
+    "order": [
+      "E",
+      "D",
+      "R",
+      "F"
+    ],
+    "arms": {
+      "D": 1,
+      "R": 4,
+      "F": 4
+    }
+  },
+  {
+    "case": 5,
+    "operation": "p005",
+    "profile": "vi-mf2-OW",
+    "form": "vi",
+    "mode": "OW",
+    "LMUL": "mf2",
+    "vl": 8,
+    "vt": 7,
+    "N": 1,
+    "latency": 2,
+    "warm": 2,
+    "keep": 5,
+    "repeat": 1,
+    "vd": 4,
+    "word": "ba8eb20b",
+    "expected": "2f4087dbe626d7d7a29a139d00000009",
+    "returns": [
+      "2f4087dbe626d7d7a29a139d00000009"
+    ],
+    "old": "2f4087dbe626d7d7a29a139dd473f248",
+    "order": [
+      "E",
+      "F",
+      "R",
+      "D"
+    ],
+    "arms": {
+      "D": 1,
+      "R": 4,
+      "F": 4
+    }
+  },
+  {
+    "case": 6,
+    "operation": "p006",
+    "profile": "vi-mf2-AC",
+    "form": "vi",
+    "mode": "AC",
+    "LMUL": "mf2",
+    "vl": 8,
+    "vt": 7,
+    "N": 1,
+    "latency": 2,
+    "warm": 2,
+    "keep": 5,
+    "repeat": 1,
+    "vd": 4,
+    "word": "be8eb20b",
+    "expected": "102d16b0243cd9e18de40fc736d22454",
+    "returns": [
+      "102d16b0243cd9e18de40fc736d22454"
+    ],
+    "old": "102d16b0243cd9e18de40fc736d222b3",
+    "order": [
+      "E",
+      "D",
+      "R",
+      "F"
+    ],
+    "arms": {
+      "D": 1,
+      "R": 4,
+      "F": 4
+    }
+  },
+  {
+    "case": 7,
+    "operation": "p007",
+    "profile": "vi-m1-OW",
+    "form": "vi",
+    "mode": "OW",
+    "LMUL": "m1",
+    "vl": 16,
+    "vt": 0,
+    "N": 1,
+    "latency": 2,
+    "warm": 2,
+    "keep": 5,
+    "repeat": 1,
+    "vd": 4,
+    "word": "ba8eb20b",
+    "expected": "a31afb65c362042eb9ad207f0000038d",
+    "returns": [
+      "a31afb65c362042eb9ad207f0000038d"
+    ],
+    "old": "a31afb65c362042eb9ad207f436faa37",
+    "order": [
+      "E",
+      "F",
+      "R",
+      "D"
+    ],
+    "arms": {
+      "D": 1,
+      "R": 4,
+      "F": 4
+    }
+  },
+  {
+    "case": 8,
+    "operation": "p008",
+    "profile": "vi-m1-AC",
+    "form": "vi",
+    "mode": "AC",
+    "LMUL": "m1",
+    "vl": 16,
+    "vt": 0,
+    "N": 1,
+    "latency": 2,
+    "warm": 2,
+    "keep": 5,
+    "repeat": 1,
+    "vd": 4,
+    "word": "be8eb20b",
+    "expected": "89071f83e4e237b64d5110309c48f0ea",
+    "returns": [
+      "89071f83e4e237b64d5110309c48f0ea"
+    ],
+    "old": "89071f83e4e237b64d5110309c48efd9",
+    "order": [
+      "E",
+      "D",
+      "R",
+      "F"
+    ],
+    "arms": {
+      "D": 1,
+      "R": 4,
+      "F": 4
+    }
+  },
+  {
+    "case": 9,
+    "operation": "p009",
+    "profile": "vi-m2-OW",
+    "form": "vi",
+    "mode": "OW",
+    "LMUL": "m2",
+    "vl": 32,
+    "vt": 1,
+    "N": 2,
+    "latency": 2,
+    "warm": 2,
+    "keep": 5,
+    "repeat": 1,
+    "vd": 4,
+    "word": "ba8eb20b",
+    "expected": "c1772169030613ebd19c92fb00000528",
+    "returns": [
+      "c1772169030613ebd19c92fb00000528"
+    ],
+    "old": "c1772169030613ebd19c92fb0306fa78",
+    "order": [
+      "E",
+      "F",
+      "R",
+      "D"
+    ],
+    "arms": {
+      "D": 1,
+      "R": 6,
+      "F": 5
+    }
+  },
+  {
+    "case": 10,
+    "operation": "p010",
+    "profile": "vi-m2-AC",
+    "form": "vi",
+    "mode": "AC",
+    "LMUL": "m2",
+    "vl": 32,
+    "vt": 1,
+    "N": 2,
+    "latency": 2,
+    "warm": 2,
+    "keep": 5,
+    "repeat": 1,
+    "vd": 4,
+    "word": "be8eb20b",
+    "expected": "e054e4033e3548b8adb17039ca954a56",
+    "returns": [
+      "e054e4033e3548b8adb17039ca954a56"
+    ],
+    "old": "e054e4033e3548b8adb17039ca954be2",
+    "order": [
+      "E",
+      "D",
+      "R",
+      "F"
+    ],
+    "arms": {
+      "D": 1,
+      "R": 6,
+      "F": 5
+    }
+  },
+  {
+    "case": 11,
+    "operation": "p011",
+    "profile": "vi-m4-OW",
+    "form": "vi",
+    "mode": "OW",
+    "LMUL": "m4",
+    "vl": 64,
+    "vt": 2,
+    "N": 4,
+    "latency": 6,
+    "warm": 2,
+    "keep": 5,
+    "repeat": 1,
+    "vd": 4,
+    "word": "ba8eb20b",
+    "expected": "e6dc8372150783ab2e26abe5000009b1",
+    "returns": [
+      "e6dc8372150783ab2e26abe5000009b1"
+    ],
+    "old": "e6dc8372150783ab2e26abe55b6dbbbd",
+    "order": [
+      "E",
+      "F",
+      "R",
+      "D"
+    ],
+    "arms": {
+      "D": 1,
+      "R": 6,
+      "F": 5
+    }
+  },
+  {
+    "case": 12,
+    "operation": "p012",
+    "profile": "vi-m4-AC",
+    "form": "vi",
+    "mode": "AC",
+    "LMUL": "m4",
+    "vl": 64,
+    "vt": 2,
+    "N": 4,
+    "latency": 6,
+    "warm": 2,
+    "keep": 5,
+    "repeat": 1,
+    "vd": 4,
+    "word": "be8eb20b",
+    "expected": "4bcdefee178ce2096cb1beef224be4c4",
+    "returns": [
+      "4bcdefee178ce2096cb1beef224be4c4"
+    ],
+    "old": "4bcdefee178ce2096cb1beef224bdef7",
+    "order": [
+      "E",
+      "D",
+      "R",
+      "F"
+    ],
+    "arms": {
+      "D": 1,
+      "R": 6,
+      "F": 5
+    }
+  },
+  {
+    "case": 13,
+    "operation": "p013",
+    "profile": "vi-m8-OW",
+    "form": "vi",
+    "mode": "OW",
+    "LMUL": "m8",
+    "vl": 128,
+    "vt": 3,
+    "N": 8,
+    "latency": 6,
+    "warm": 2,
+    "keep": 5,
+    "repeat": 1,
+    "vd": 4,
+    "word": "ba8eb20b",
+    "expected": "bf241127121895714240002e00000738",
+    "returns": [
+      "bf241127121895714240002e00000738"
+    ],
+    "old": "bf241127121895714240002e3b2f89f4",
+    "order": [
+      "E",
+      "F",
+      "R",
+      "D"
+    ],
+    "arms": {
+      "D": 1,
+      "R": 14,
+      "F": 5
+    }
+  },
+  {
+    "case": 14,
+    "operation": "p014",
+    "profile": "vi-m8-AC",
+    "form": "vi",
+    "mode": "AC",
+    "LMUL": "m8",
+    "vl": 128,
+    "vt": 3,
+    "N": 8,
+    "latency": 6,
+    "warm": 2,
+    "keep": 5,
+    "repeat": 1,
+    "vd": 4,
+    "word": "be8eb20b",
+    "expected": "30159cbdaaa8e38e811b53fce64ae29e",
+    "returns": [
+      "30159cbdaaa8e38e811b53fce64ae29e"
+    ],
+    "old": "30159cbdaaa8e38e811b53fce64ad056",
+    "order": [
+      "E",
+      "D",
+      "R",
+      "F"
+    ],
+    "arms": {
+      "D": 1,
+      "R": 14,
+      "F": 5
+    }
+  }
+]

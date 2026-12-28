@@ -1,0 +1,21 @@
+[src/isa/riscv64/init.c:260,init_isa] NEMU will start from pc 0x10000000
+[src/device/io/port-io.c:35,add_pio_map_with_diff] Add port-io map 'uart16550' at [0x00000000000003f8, 0x0000000000000417]
+[src/device/io/port-io.c:35,add_pio_map_with_diff] Add port-io map 'uartlite' at [0x00000000000003f8, 0x0000000000000404]
+[src/device/io/port-io.c:35,add_pio_map_with_diff] Add port-io map 'screen' at [0x0000000000000100, 0x0000000000000107]
+[src/device/io/port-io.c:35,add_pio_map_with_diff] Add port-io map 'keyboard' at [0x0000000000000060, 0x0000000000000063]
+[src/device/sdcard.c:137,init_sdcard] Can not find sdcard image: 
+[src/monitor/image_loader.c:205,load_img] Loading image (checkpoint/bare metal app/bbl) from cmdline: $E8_SHARE/scorelab/density/rr_fwd.bin
+
+[src/monitor/image_loader.c:250,load_img] Read 18576 bytes from file $E8_SHARE/scorelab/density/rr_fwd.bin to 0x0x715dbdc00000
+[src/monitor/monitor.c:63,welcome] Debug: OFF
+[src/monitor/monitor.c:68,welcome] Build time: 10:55:57, Dec 22 2026
+Welcome to riscv64-NEMU!
+For help, type "help"
+[$E8_WORK/nemu-cli/src/isa/riscv64/include/../instr/special.h:38,execute] nemu_trap case 0
+[src/cpu/cpu-exec.c:990,cpu_exec] nemu: HIT GOOD TRAP at pc = 0x0000000080000070
+[src/cpu/cpu-exec.c:996,cpu_exec] trap code:0
+[src/cpu/cpu-exec.c:156,monitor_statistic] host time spent = 7931 us
+[src/cpu/cpu-exec.c:158,monitor_statistic] total guest instructions = 20425
+[src/cpu/cpu-exec.c:164,monitor_statistic] vst count = 0, vst unit count = 0, vst unit optimized count = 0
+[src/cpu/cpu-exec.c:167,monitor_statistic] simulation frequency = 2575337 instr/s
+[src/utils/state.c:30,is_exit_status_bad] NEMU exit with good state: 2, halt ret: 0

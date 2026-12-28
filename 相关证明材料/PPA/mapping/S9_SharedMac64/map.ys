@@ -1,0 +1,15 @@
+read_slang -D SYNTHESIS --top SharedMac64 SharedMac64.sv
+hierarchy -check -top SharedMac64
+proc
+opt
+check -assert
+synth -flatten -noabc -top SharedMac64
+dfflibmap -liberty nangate45.lib
+abc -liberty nangate45.lib -constr abc.constr
+clean
+delete t:$scopeinfo
+read_liberty -lib nangate45.lib
+check -assert -mapped
+tee -o stat.json stat -top SharedMac64 -liberty nangate45.lib -json
+stat -top SharedMac64 -liberty nangate45.lib
+write_json cells.json

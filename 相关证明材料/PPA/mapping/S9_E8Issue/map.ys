@@ -1,0 +1,15 @@
+read_slang -D SYNTHESIS --top E8Issue E8Issue.sv
+hierarchy -check -top E8Issue
+proc
+opt
+check -assert
+synth -flatten -noabc -top E8Issue
+dfflibmap -liberty nangate45.lib
+abc -liberty nangate45.lib -constr abc.constr
+clean
+delete t:$scopeinfo
+read_liberty -lib nangate45.lib
+check -assert -mapped
+tee -o stat.json stat -top E8Issue -liberty nangate45.lib -json
+stat -top E8Issue -liberty nangate45.lib
+write_json cells.json

@@ -1,0 +1,86 @@
+{
+  "mode": "sign9",
+  "suite": "standard",
+  "seed": 20261227,
+  "rtl": "C:\\Users\\ZKHC\\VDOT-Lab\\sign9\\build-xs\\build\\rtl",
+  "modules": {},
+  "generated_assertions": true,
+  "engine": "verilator",
+  "harness": {},
+  "version": "Verilator 5.051 devel rev v5.050-294-gc81be029a (mod)",
+  "icarus_copy": null,
+  "coverage": {
+    "op_count": 396,
+    "histogram_by_sign": {
+      "ss": 988,
+      "uu": 986,
+      "su": 988,
+      "us": 988
+    },
+    "cases_by_group": {
+      "mf2": 1518,
+      "m1": 536,
+      "m8": 246,
+      "m2": 412,
+      "m4": 422,
+      "mf8": 408,
+      "mf4": 408
+    },
+    "hist_age": {
+      "0": 28,
+      "1": 28,
+      "2": 28,
+      "3": 28
+    },
+    "active_slice_widths": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "source_polarities": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "permuted_prefixes": 790
+  },
+  "instructions": 3980,
+  "arithmetic_beats": 8660,
+  "product_buses": 8630,
+  "profile_count": 368,
+  "counts": {
+    "rvv": 30,
+    "single": 80,
+    "history_seed": 16,
+    "history_consumer": 112,
+    "interleaved": 16,
+    "edge_A_zero": 8,
+    "edge_B_zero": 8,
+    "edge_positive_max": 8,
+    "edge_same_bits": 8,
+    "edge_ff_ff": 8,
+    "edge_extreme": 8,
+    "edge_int32_max_plus_1": 8,
+    "edge_uint32_max_plus_1": 8,
+    "edge_int32_min_minus_1": 6,
+    "edge_full_extreme": 16,
+    "all": 368,
+    "vl0": 368,
+    "min": 368,
+    "zero_mask": 368,
+    "sparse": 368,
+    "random_mask": 368,
+    "unmasked": 368,
+    "mf2_sweep": 448,
+    "imm_sweep": 512,
+    "x0": 104
+  },
+  "verification": "one beat each available clock; expected final output independently calculated from all active architectural elements",
+  "simulator_returncode": 0,
+  "compare_mismatch": 0,
+  "first_failures": [],
+  "pass": true,
+  "finished_utc": "2026-12-27T12:27:49.592103+00:00"
+}

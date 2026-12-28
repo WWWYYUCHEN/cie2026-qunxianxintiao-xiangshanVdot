@@ -1,0 +1,23 @@
+{
+  "name": "S9_VDotLongEndpoint",
+  "group": "Sign9 module",
+  "top": "VDotLongEndpoint",
+  "files": 1,
+  "area_um2": 7898.072,
+  "comb_area_um2": 2669.044,
+  "seq_area_um2": 5229.028,
+  "kge": 9.897,
+  "total_cells": 2447,
+  "comb_cells": 1291,
+  "seq_ff": 1156,
+  "abc_delay_ps": 262.46,
+  "abc_delay_ns": 0.2625,
+  "elapsed_s": 1.51,
+  "yosys_version": "Yosys 0.68+136 (git sha1 c30457480-dirty, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)\",",
+  "pdk": "NangateOpenCellLibrary_typical (45nm, NAND2_X1=0.798 um2)",
+  "rtl_sha256": {
+    "VDotLongEndpoint.sv": "fe08ae64e4e7645c94adceb88a171dbad2874ef97db19b69870faefd0595d840"
+  },
+  "cells_json": "runs/S9_VDotLongEndpoint/cells.json",
+  "netlist": "138a4078f983b1aeff4c25f9f3c07fc2e65a14cb502557af27e4886aa4841eb0"
+}

@@ -1,0 +1,10 @@
+{
+  "tag": "V2_VFEX0",
+  "unit": "ExeUnit",
+  "netlist": "0d07a7edeb8ebd4440cd41f3de3fb23753b1ce1cb31b9505d0b2ccd23292fa9f",
+  "verilog": "12931db5c7e4f8247043bd494ed240b12246f85ac698b58dc8941d0cb83e4a40",
+  "gzip": "0cf86120e9e850db449ce2c024e0c4fc1629f587864b6a4460f4d3e321d7e68b",
+  "cells": 230419,
+  "library": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "area": 304900.638001
+}

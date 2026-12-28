@@ -1,78 +1,65 @@
-# 群贤芯跳 · 香山昆明湖 V2 VDOT
+# 群贤芯跳 · 基于香山处理器的 VDOT 指令设计
 
-**厦门大学｜2026 CIE RISC-V 竞赛**
+厦门大学 · 2026 CIE 全国 RISC-V 高水平创新及应用大赛 · 香山社区应用创新赛道总决赛
 
-赛题为「面向边缘AI大语言模型推理的RISC-V自定义vdot指令设计」。本作品在香山昆明湖 V2 的向量流水线接入有符号整数点积，支持七种后缀、覆盖写（OW）与累加写（AC）。在目标硬件 `VLEN=128`、`ELEN=64` 下，合法矩阵覆盖 **266 个配置**，包括 SEW 8、16、32 和 64。以配置 ID 可关联编码、寄存器组、算术期望、整核写回和基线结果。 [参赛记录](https://github.com/OpenXiangShan/XiangShanLab/pull/175)
+本仓库提供昆明湖 V2 整核源码、生成的 SystemVerilog、NEMU 参考实现、验证程序及实测记录。处理器采用 `XvdotKunminghuV2Config`，基于 XiangShan `16ae9ddcda54` 和 NEMU `a48a11f208ff`。代码可直接按目录浏览。
 
-## 参赛材料
+## 评审入口
 
-| 材料 | 内容 | 入口 |
+| 材料 | 重点 | 文件 |
 | --- | --- | --- |
-| 第一阶段技术文档 | 香山仿真环境、VADD 实验与流水线分析 | [PDF](技术文档/阶段1/01_第一阶段_环境验证与流水线分析报告.pdf) · [Word](技术文档/阶段1/01_第一阶段_环境验证与流水线分析报告.docx) |
-| 第二阶段技术文档 | 指令语义、微架构与数据通路，正数、负数和边界三类逐配置整核测试 | [PDF](技术文档/阶段2/02_第二阶段_vdot七后缀设计与基础测试.pdf) · [Word](技术文档/阶段2/02_第二阶段_vdot七后缀设计与基础测试.docx) |
-| 第三阶段技术文档 | NEMU 扩展与 Difftest、标准 RVV 等价基线、A 构型延迟方法和结果 | [PDF](技术文档/阶段3/03_第三阶段_协同仿真与性能分析.pdf) · [Word](技术文档/阶段3/03_第三阶段_协同仿真与性能分析.docx) |
-| 选拔赛答辩 | 解题思路、指令设计、通路复用与实测结果 | [PPTX](其他材料附件/答辩PPT/香山向量点积_选拔赛答辩.pptx) |
-| 相关证明材料 | Chisel、整核 Verilog、NEMU、测试代码、原始日志及逐配置结果 | [证据索引](相关证明材料/README.md) |
-| 复现教程 | 源码重建、整核复跑与延迟复算 | [复现教程](相关证明材料/复现教程.md) |
+| 第一阶段 | 仿真环境、操作日志与向量加法指令 | [PDF](技术文档/阶段1/01_第一阶段_环境验证与流水线分析报告.pdf) · [Word](技术文档/阶段1/01_第一阶段_环境验证与流水线分析报告.docx) |
+| 第二阶段 | 指令语义、配置、硬件实现及基础测试 | [PDF](技术文档/阶段2/02_基于香山处理器的VDOT指令与微架构设计报告.pdf) · [Word](技术文档/阶段2/02_基于香山处理器的VDOT指令与微架构设计报告.docx) |
+| 第三阶段 | NEMU 协同差分、等价 RVV 基线与周期分析 | [PDF](技术文档/阶段3/03_NEMU协同验证与性能加速分析报告.pdf) · [Word](技术文档/阶段3/03_NEMU协同验证与性能加速分析报告.docx) |
+| 总决赛答辩 | 数据通路、指令实例与实验结果 | [PPTX](其他材料附件/答辩PPT/群贤芯跳_基于香山处理器的VDOT指令设计_总决赛答辩.pptx) · [PDF](其他材料附件/答辩PPT/群贤芯跳_基于香山处理器的VDOT指令设计_总决赛答辩.pdf) |
+| 完整工程 | 直接阅读代码、查验运行记录、查看构建方法 | [工程索引](相关证明材料/README.md) · [构建脚本](相关证明材料/Build/) |
 
-## 指令语义与配置
+## 点积指令
 
-指令按逻辑字节位置配对有符号操作数，形成完整乘积并求和，结果按目标字段宽度回绕。OW 从零开始，AC 从同一结果字段的旧 `vd` 开始。`v0.t` 按逻辑元素控制参与乘法的字节。`VTYPE` 提供 SEW、LMUL 及掩码、尾部策略。各后缀据此确定源目的 EEW/EMUL 和写回位段。 [完整规格](相关证明材料/README.md#指令设计与实现) · [机器码表](相关证明材料/2.1_设计说明/encoding.tsv)
+输入沿用 RVV 的 e8 配置。普通源执行 8 位乘 8 位，宽源按 16 位读取源 A，源 B 仍为 8 位。每条指令把所有活动项归约为一个 32 位结果。令 I 为 `i < vl` 且满足掩码条件的元素下标集合。对非零 vl，有
 
-| 后缀 | 两路操作数 | 写回位置 | 合法配置数含 OW/AC |
-| --- | --- | --- | ---: |
-| `.vv` | 两路同宽向量 | 按组写回 | 44 |
-| `.vx` | 向量与 GPR 的低 SEW 位 | 按组写回 | 44 |
-| `.vi` | 向量与符号扩展的五位立即数 | 按组写回 | 44 |
-| `.vs` | 两路同宽向量，按相同位置配对并跨片归约 | `vd` 的低 `max(SEW,32)` 位 | 44 |
-| `.wv` | 宽向量的高、低半与窄向量配对 | 窄目的组 | 30 |
-| `.wx` | 宽向量的高、低半与按 SEW 准备的 GPR 配对 | 窄目的组 | 30 |
-| `.wi` | 宽向量的高、低半与按 SEW 准备的立即数配对 | 窄目的组 | 30 |
-
-| 合法配置数 | SEW 8 | SEW 16 | SEW 32 | SEW 64 | 合计 |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| `.vv/.vx/.vi/.vs` | 56 | 48 | 40 | 32 | 176 |
-| `.wv/.wx/.wi` | 36 | 30 | 24 | 0 | 90 |
-
-宽源形式的 `vs2` 使用 `EEW=2×SEW` 与 `EMUL=2×LMUL`，目的使用 `EEW=SEW` 与 `EMUL=LMUL`。宽源不得超过 ELEN 或 8 个物理寄存器，寄存器组还需满足对齐与重叠约束。矩阵记录各合法 LMUL 组合、写回位段与手算样例。 [266 行配置矩阵](相关证明材料/2.1_设计说明/config-matrix.tsv) · [操作数形式审计](相关证明材料/2.1_设计说明/suffix-applicability.tsv)
-
-`e32/m1, VL=1` 的 `.wv` 把宽源的两半 `[1,2,3,4]` 和 `[5,6,7,8]` 分别与窄系数 `[9,10,11,12]` 做点积。结果为 `(1+5)×9 + (2+6)×10 + (3+7)×11 + (4+8)×12 = 388`。OW 写 `388`，AC 在对应旧 `vd` 字段为 `5` 时写 `393`。 [跨 SEW 数据通路图](相关证明材料/2.1_设计说明/七后缀与跨SEW数据通路图.pdf)
-
-## 解题思路与香山通路复用
-
-```mermaid
-flowchart LR
-    D["VTYPE 与译码拆分"] --> R["重命名与向量发射"]
-    R --> P["GPR / 立即数经 i2v 准备"]
-    R --> V["VDotU：乘积、求和与累加"]
-    P --> V
-    V --> T[".vs 部分和写临时物理寄存器"]
-    T --> R
-    V --> M["MGU 合并谓词与尾部"]
-    M --> W["向量写回与退休"]
+```text
+D = ((AC ? old_vd[31:0] : 0) + sum(A[i] * B[i] for i in I)) mod 2^32
 ```
 
-- `.vv/.vx/.vi` 沿用香山向量拆分，GPR 与立即数形式通过 `i2v` 广播。宽源形式沿用宽源读取和窄目的半片更新，广播微操作与算术片序分别计数。
-- `.vs` 的叶微操作生成分片部分和，后续微操作经临时物理寄存器归约。最终微操作写架构目的。点积算术与旧目的累加共用 `VDotU`，谓词及尾部保留接入原有 MGU。
-- AC 对独立结果字段进行打包，在相邻字段间插入守卫位后执行加法。守卫位吸收本字段进位，保留每个字段各自的回绕语义。 [设计与 RTL 入口](相关证明材料/README.md#指令设计与实现)
+A、B 分别按指令指定的有符号或无符号方式解释。覆盖写 OW 的初值为零，累加写 AC 只加一次旧目的值。低 32 位写入 `vd[31:0]`，其余位按尾部策略处理。vl 为零时整条目的寄存器保持原值。
 
-两种构型共享 Chisel 实现和同一 Difftest reference。参数 `vdotEnableVfex2` 控制 VFEX2 的挂载。VFEX0 与 VFEX1 共用实体写回口 0，VDOT 选择编号较低的 VFEX0。VFEX2 使用独立的写回口 1。
+| 输入形态 | 后缀 | 合法 LMUL | 基础配置 |
+| --- | --- | --- | ---: |
+| 普通源 | `.vv`、`.vx`、`.vi`、`.vs` | mf8、mf4、mf2、m1、m2、m4、m8 | 224 |
+| 宽源 | `.wv`、`.wx`、`.wi` | mf8、mf4、mf2、m1、m2、m4 | 144 |
 
-| 构型 | VDOT 执行口 | 实体写回口 | 验证 |
-| --- | --- | --- | --- |
-| A | `VFEX0` | 0 | 整核功能、Difftest、标准 RVV 等价、依赖链延迟 |
-| B | `VFEX0`、`VFEX2` | 0、1 | 整核功能、Difftest、标准 RVV 等价、双口接收与退休跟踪 |
+七种后缀、两种写入方式和 SS、SU、US、UU 四种符号组合形成 56 类编码。计入合法 LMUL 共 368 种基础配置。宽源 A 的有效寄存器组倍数 EMUL = 2 × LMUL，m8 会超过组大小上限。
 
-## 整核验证与标准 RVV 延迟
+## 从译码跟到写回
 
-A、B 各通过 **2,062 条整核 Difftest 架构记录**。每档的正数、负数和边界三类测试各覆盖 **266 个配置**，共 **798 次活动写回**。机制用例覆盖寄存器组及重叠、谓词与尾部、VL、旧值依赖、flush、非法编码与向量 CSR。整核 `emu` 通过 Difftest 接口在指令提交边界与 NEMU reference 对照架构状态。独立标量模型按输入和旧 `vd` 复算逐例期望。 [整核证据与三类测试入口](相关证明材料/README.md#整核功能与差分)
+| 环节 | 代码入口 | 核对内容 |
+| --- | --- | --- |
+| 指令定义 | [XVDotDecode](相关证明材料/XiangShan/src/main/scala/xiangshan/backend/decode/XVDotDecode.scala) · [VDotShape](相关证明材料/XiangShan/src/main/scala/xiangshan/backend/fu/xvdot/VDotShape.scala) | custom-0 编码、操作数角色与现有 9 位 fuOpType 的复用 |
+| 拆片 | [DecodeUnitComp](相关证明材料/XiangShan/src/main/scala/xiangshan/backend/decode/DecodeUnitComp.scala) | 源寄存器组索引、按 LMUL 拆分和尾片单次写回 |
+| 乘法与归约 | [SharedRows](相关证明材料/XiangShan/src/main/scala/xiangshan/backend/fu/wrapper/SharedRows.scala) · [E8Reducer](相关证明材料/XiangShan/src/main/scala/xiangshan/backend/fu/xvdot/E8Reducer.scala) | 单 VFEX0 复用两路原生乘法资源，局部压缩及跨片进位保存归约 |
+| 累加相关性 | [E8Issue](相关证明材料/XiangShan/src/main/scala/xiangshan/backend/fu/xvdot/E8Issue.scala) · [Og2ForVector](相关证明材料/XiangShan/src/main/scala/xiangshan/backend/datapath/Og2ForVector.scala) | 按物理寄存器版本匹配旧目的值并控制前递 |
+| 整核 RTL | [SimTop](相关证明材料/SystemVerilog/build/rtl/SimTop.sv) · [VIMacU](相关证明材料/SystemVerilog/build/rtl/VIMacU.sv) · [E8Reducer](相关证明材料/SystemVerilog/build/rtl/E8Reducer.sv) | 生成的 1,776 份 SystemVerilog 文件和仿真辅助接口 |
+| 软件参考 | [NEMU 指令执行](相关证明材料/NEMU/src/isa/riscv64/instr/rvv/xvdot.h) · [NEMU 工程](相关证明材料/NEMU/) | 独立计算点积并配合 RTL 提交状态做差分检查 |
 
-标准 RVV 基线使用已有向量指令组合表达同一操作数准备、点积、归约和写回语义，逐配置与独立 oracle 对照。**519 个等价候选**在 A、B 共形成 **1,038 个整核端点**。 [基线等价矩阵](相关证明材料/3.2_标准RVV基线/STAGE32-PER-ID.tsv)
+## 验证与性能
 
-A 构型在同一测试 ELF 中执行 VDOT、标准 RVV 与空链。OW 经向量源串接结果，AC 经旧 `vd` 串接结果。测量记录 `rdcycle`、`rdinstret`、链步数及自检结果，扣除空链后按步数归一化。每行选实测最快的已验证等价 RVV 候选计算倍率。**266 个配置的中位加速比为 6.657×，265 个大于 1×**。`.vs` 的分数 LMUL 累加配置 `v128-el64-e8-mf4-ac-vs` 为 **0.934×**，其标准序列的固定输入预计算成本计入计时窗口。 [逐配置延迟](相关证明材料/3.3_A构型延迟/MATRIX-266-A.tsv) · [计时复算方法](相关证明材料/复现教程.md#4-复算-a-构型延迟)
+- [整核功能与差分记录](相关证明材料/功能测试/整核差分测试一览.csv)覆盖基础、边界、立即数和连续累加。四组覆盖 56 类编码与 112 种基础配置，共 1,134 条点积、2,308 个算术片，零跳过。独立配置对照为 16 条合法指令和 3 条预期非法指令。执行单元回归共 3,980 组，覆盖 368 种基础配置。
+- [INT8 GEMM](相关证明材料/性能测试/GEMM_256x512x256/) 计算 A×B+C，M、K、N 为 256、512、256，使用 [C 参考程序](相关证明材料/性能测试/GEMM_256x512x256/golden_ref.c) 核对输出。五档 LMUL 各有一份 VDOT 程序和一份 RVV 程序。下表采用包含排布开销的[整核总周期](相关证明材料/性能测试/GEMM统计/整核周期_256x512x256.csv)。
+- 性能沿用已归档的双有符号 SS 实测。四符号的功能覆盖与性能测量范围分别统计。
 
-## 源码与复现
+| LMUL | VDOT 周期 | RVV 周期 | 同档 RVV / VDOT |
+| --- | ---: | ---: | ---: |
+| mf2 | 17,882,430 | 24,068,074 | 1.346× |
+| m1 | 9,482,535 | 22,340,371 | 2.356× |
+| m2 | 6,093,651 | 18,767,915 | 3.080× |
+| m4 | 6,311,510 | 20,250,695 | 3.209× |
+| m8 | 6,008,450 | 20,183,026 | 3.359× |
 
-GitHub 当前分支收录正式材料、源码补丁、配置矩阵和逐配置数据。完整源码重建包、A/B 整核 Verilog、NEMU、ELF 与原始日志可从证明材料下载。在 Linux x86-64 上使用 Chisel 生成 RTL，经 Verilator 构建整核 `emu`，配合 NEMU reference 复跑。 [源码与验证下载](相关证明材料/README.md) · [复现步骤](相关证明材料/复现教程.md)
+分别选择各自最快的实现，RVV m2 对 VDOT m8 为 18,767,915 / 6,008,450 = **3.124×**。同为 m8 时为 **3.359×**。
 
-首次提交的完整代码与 VADD 实验归档保存在 `preliminary` 分支。 [初赛代码归档](https://github.com/WWWYYUCHEN/cie2026-qunxianxintiao-xiangshanVdot/tree/preliminary/代码完整归档)
+[独立 VFEX0 面积和时序](相关证明材料/PPA/原版与本设计_面积和时序.csv)使用同工艺库、同约束的布线前对比。面积增加 7.738%。两种线载假设下所需周期分别变化 −2.35% 和 +2.28%。参考约束下仍有负裕量，整核物理时序尚未签核。
+
+## 历史版本
+
+[选拔赛](https://github.com/WWWYYUCHEN/cie2026-qunxianxintiao-xiangshanVdot/tree/selection) · [初赛](https://github.com/WWWYYUCHEN/cie2026-qunxianxintiao-xiangshanVdot/tree/preliminary) · [选拔赛登记 PR #197](https://github.com/OpenXiangShan/XiangShanLab/pull/197) · [初赛登记 PR #175](https://github.com/OpenXiangShan/XiangShanLab/pull/175)

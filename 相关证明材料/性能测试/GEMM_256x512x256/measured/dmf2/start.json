@@ -1,0 +1,49 @@
+{
+ "name": "dmf2",
+ "model": "4e97a76362cc7d1c3ac4af716c909892156cf469f9cd8ead914290010b32ea0d",
+ "ROM": "a3360212cf7bb784119c1719c9258362f8567803601b2359aee2c104864fa994",
+ "arguments": [
+  2000000000,
+  2148544512,
+  2,
+  2147484056,
+  2147484352,
+  2147484556,
+  2147484552
+ ],
+ "checkpoint": "970e03b174c6a93a7853c7f2a4ba50eba321e3ca65d2277ee3fd404e9bef6ec9",
+ "raw_bounds": [
+  0,
+  256,
+  0,
+  256,
+  0
+ ],
+ "M": 256,
+ "K": 512,
+ "N": 256,
+ "MAC": 33554432,
+ "outputs": 65536,
+ "vl": 8,
+ "algorithm": "d",
+ "LMUL": "mf2",
+ "prepacked": false,
+ "setup": 7441,
+ "compute": 16191769,
+ "text": "3b567217721aab1b241974c582320f724ab6123c5d5176371d3f3576ee0c0dd4",
+ "image": "4f3f6ec4267b6a6fd3133871f401d7bd9c2ceecdf07e939ac31d738c6df4958d",
+ "shared_code": "f117173b31e89f4d8608ef6814b887d94b38a326e39be1770d38c4e3680f4787",
+ "data": "d2f14e77f453836fbcfe5054c34625fc7cf1463cad2af1578472c508f602f723",
+ "expected": "3e64c2d69c22b99ebe2cbfd5bb65d6a00ad171c58d940e44d24eaacb6cf75809",
+ "assembly": "6f0afc46df1db6ceddad67fa76900a3c6b16ddf8f0d63ccf2f0a7f8d24668117",
+ "begin": 2147483852,
+ "gemm": 2147483964,
+ "end": 2147484156,
+ "actual": 2148544512,
+ "pcs": [
+  2147484056,
+  2147484352,
+  2147484556,
+  2147484552
+ ]
+}

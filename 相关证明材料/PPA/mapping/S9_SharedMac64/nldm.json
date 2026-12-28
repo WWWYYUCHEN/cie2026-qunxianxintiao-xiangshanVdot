@@ -1,0 +1,32 @@
+[
+  {
+    "tag": "S9_SharedMac64",
+    "extra_ff_per_pin": 0.0,
+    "worst": "RR",
+    "delay_ps": "4583.88",
+    "start": "sewS1_oneHot[0]",
+    "end": "productBus[127].D",
+    "cap_viol": 0,
+    "slew_viol": 0,
+    "IR_ps": "1273.31",
+    "RR_ps": "4583.88",
+    "RO_ps": "2221.91",
+    "IO_ps": "-",
+    "netlist_json_sha256": "3f9f06e3145e3a1e0b008b51641328e8ceddcfcdadfe7629979b30f40f84987f"
+  },
+  {
+    "tag": "S9_SharedMac64",
+    "extra_ff_per_pin": 0.5,
+    "worst": "RR",
+    "delay_ps": "5020.25",
+    "start": "sewS1_oneHot[1]",
+    "end": "productBus[127].D",
+    "cap_viol": 4,
+    "slew_viol": 0,
+    "IR_ps": "1497.36",
+    "RR_ps": "5020.25",
+    "RO_ps": "2468.56",
+    "IO_ps": "-",
+    "netlist_json_sha256": "3f9f06e3145e3a1e0b008b51641328e8ceddcfcdadfe7629979b30f40f84987f"
+  }
+]

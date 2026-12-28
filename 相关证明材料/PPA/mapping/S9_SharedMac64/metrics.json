@@ -1,0 +1,23 @@
+{
+  "name": "S9_SharedMac64",
+  "group": "Sign9 module",
+  "top": "SharedMac64",
+  "files": 1,
+  "area_um2": 34499.402,
+  "comb_area_um2": 30709.168,
+  "seq_area_um2": 3790.234,
+  "kge": 43.232,
+  "total_cells": 28823,
+  "comb_cells": 27985,
+  "seq_ff": 838,
+  "abc_delay_ps": 4440.91,
+  "abc_delay_ns": 4.4409,
+  "elapsed_s": 20.19,
+  "yosys_version": "Yosys 0.68+136 (git sha1 c30457480-dirty, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)\",",
+  "pdk": "NangateOpenCellLibrary_typical (45nm, NAND2_X1=0.798 um2)",
+  "rtl_sha256": {
+    "SharedMac64.sv": "5081bb90ded1e1bbde6bd442b4d3553955d75b4ba9746ddcef27a8b3228a7d02"
+  },
+  "cells_json": "runs/S9_SharedMac64/cells.json",
+  "netlist": "3f9f06e3145e3a1e0b008b51641328e8ceddcfcdadfe7629979b30f40f84987f"
+}

@@ -1,0 +1,18 @@
+M=256 K=512 N=256 MAC=33554432 outputs=65536
+wrap_pos=0 wrap_neg=0 exact_min=-937590 exact_max=935602
+D_min=-937590 D_max=935602 sum_i64=17409898
+D[0,0] C=-524288 dot=-131074 exact=-655362 i32=-655362 hex=fff5fffe
+D[0,7] C=0 dot=100575 exact=100575 i32=100575 hex=000188df
+D[5,6] C=-383141 dot=95179 exact=-287962 i32=-287962 hex=fffb9b26
+D[145,118] C=258290 dot=-209264 exact=49026 i32=49026 hex=0000bf82
+D[255,255] C=524287 dot=145309 exact=669596 i32=669596 hex=000a379c
+PASS words=65536 mismatch=0 NEMU\dmf2\D.bin
+PASS words=65536 mismatch=0 NEMU\rmf2\D.bin
+PASS words=65536 mismatch=0 NEMU\dm1\D.bin
+PASS words=65536 mismatch=0 NEMU\rm1\D.bin
+PASS words=65536 mismatch=0 NEMU\dm2\D.bin
+PASS words=65536 mismatch=0 NEMU\rm2\D.bin
+PASS words=65536 mismatch=0 NEMU\dm4\D.bin
+PASS words=65536 mismatch=0 NEMU\rm4\D.bin
+PASS words=65536 mismatch=0 NEMU\dm8\D.bin
+PASS words=65536 mismatch=0 NEMU\rm8\D.bin

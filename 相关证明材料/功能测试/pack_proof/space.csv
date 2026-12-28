@@ -1,0 +1,513 @@
+code,pre_split,post_split,accepted_after_split,post_meaning
+0x000,unused,unused,0,
+0x001,vmulhu,vmulhu,0,
+0x002,unused,unused,0,
+0x003,unused,unused,0,
+0x004,unused,unused,0,
+0x005,unused,unused,0,
+0x006,unused,unused,0,
+0x007,unused,register,1,"(0, 0, 0, 'reg', 0)"
+0x008,vwmulu,vwmulu,0,
+0x009,unused,unused,0,
+0x00a,vwmaccu,vwmaccu,0,
+0x00b,unused,unused,0,
+0x00c,unused,unused,0,
+0x00d,unused,unused,0,
+0x00e,unused,unused,0,
+0x00f,unused,register,1,"(0, 0, 0, 'reg', 1)"
+0x010,unused,unused,0,
+0x011,unused,unused,0,
+0x012,unused,unused,0,
+0x013,unused,unused,0,
+0x014,unused,unused,0,
+0x015,unused,unused,0,
+0x016,unused,unused,0,
+0x017,unused,register,1,"(0, 1, 0, 'reg', 0)"
+0x018,unused,unused,0,
+0x019,unused,unused,0,
+0x01a,unused,unused,0,
+0x01b,unused,unused,0,
+0x01c,unused,unused,0,
+0x01d,unused,unused,0,
+0x01e,unused,unused,0,
+0x01f,unused,register,1,"(0, 1, 0, 'reg', 1)"
+0x020,unused,unused,0,
+0x021,unused,unused,0,
+0x022,unused,unused,0,
+0x023,unused,unused,0,
+0x024,unused,unused,0,
+0x025,unused,unused,0,
+0x026,unused,unused,0,
+0x027,unused,register,1,"(1, 0, 0, 'reg', 0)"
+0x028,unused,unused,0,
+0x029,unused,unused,0,
+0x02a,unused,unused,0,
+0x02b,unused,unused,0,
+0x02c,unused,unused,0,
+0x02d,unused,unused,0,
+0x02e,unused,unused,0,
+0x02f,unused,register,1,"(1, 0, 0, 'reg', 1)"
+0x030,unused,unused,0,
+0x031,unused,unused,0,
+0x032,unused,unused,0,
+0x033,unused,unused,0,
+0x034,unused,unused,0,
+0x035,unused,unused,0,
+0x036,unused,unused,0,
+0x037,unused,register,1,"(1, 1, 0, 'reg', 0)"
+0x038,unused,unused,0,
+0x039,unused,unused,0,
+0x03a,vwmaccsu,vwmaccsu,0,
+0x03b,unused,unused,0,
+0x03c,unused,unused,0,
+0x03d,unused,unused,0,
+0x03e,unused,unused,0,
+0x03f,unused,register,1,"(1, 1, 0, 'reg', 1)"
+0x040,unused,unused,0,
+0x041,vmulhsu,vmulhsu,0,
+0x042,unused,unused,0,
+0x043,unused,unused,0,
+0x044,unused,unused,0,
+0x045,unused,unused,0,
+0x046,unused,unused,0,
+0x047,unused,register,1,"(0, 0, 1, 'reg', 0)"
+0x048,vwmulsu,vwmulsu,0,
+0x049,unused,unused,0,
+0x04a,unused,unused,0,
+0x04b,unused,unused,0,
+0x04c,unused,unused,0,
+0x04d,unused,unused,0,
+0x04e,unused,unused,0,
+0x04f,unused,register,1,"(0, 0, 1, 'reg', 1)"
+0x050,unused,unused,0,
+0x051,unused,unused,0,
+0x052,unused,unused,0,
+0x053,unused,unused,0,
+0x054,unused,unused,0,
+0x055,unused,unused,0,
+0x056,unused,unused,0,
+0x057,unused,register,1,"(0, 1, 1, 'reg', 0)"
+0x058,unused,unused,0,
+0x059,unused,unused,0,
+0x05a,vwmaccus,vwmaccus,0,
+0x05b,unused,unused,0,
+0x05c,unused,unused,0,
+0x05d,unused,unused,0,
+0x05e,unused,unused,0,
+0x05f,unused,register,1,"(0, 1, 1, 'reg', 1)"
+0x060,vmul,vmul,0,
+0x061,vmulh,vmulh,0,
+0x062,unused,unused,0,
+0x063,unused,unused,0,
+0x064,unused,unused,0,
+0x065,unused,unused,0,
+0x066,vsmul,vsmul,0,
+0x067,unused,register,1,"(1, 0, 1, 'reg', 0)"
+0x068,vwmul,vwmul,0,
+0x069,unused,unused,0,
+0x06a,unused,unused,0,
+0x06b,unused,unused,0,
+0x06c,unused,unused,0,
+0x06d,unused,unused,0,
+0x06e,unused,unused,0,
+0x06f,unused,register,1,"(1, 0, 1, 'reg', 1)"
+0x070,unused,unused,0,
+0x071,unused,unused,0,
+0x072,vmacc,vmacc,0,
+0x073,vnmsac,vnmsac,0,
+0x074,vmadd,vmadd,0,
+0x075,vnmsub,vnmsub,0,
+0x076,unused,unused,0,
+0x077,unused,register,1,"(1, 1, 1, 'reg', 0)"
+0x078,unused,unused,0,
+0x079,unused,unused,0,
+0x07a,vwmacc,vwmacc,0,
+0x07b,unused,unused,0,
+0x07c,unused,unused,0,
+0x07d,unused,unused,0,
+0x07e,unused,unused,0,
+0x07f,unused,register,1,"(1, 1, 1, 'reg', 1)"
+0x080,unused,literal,1,"(0, 0, 0, 'lit', -1)"
+0x081,unused,literal,1,"(0, 0, 0, 'lit', -2)"
+0x082,unused,literal,1,"(0, 0, 0, 'lit', -3)"
+0x083,unused,literal,1,"(0, 0, 0, 'lit', -4)"
+0x084,unused,literal,1,"(0, 0, 0, 'lit', -5)"
+0x085,unused,literal,1,"(0, 0, 0, 'lit', -6)"
+0x086,unused,literal,1,"(0, 0, 0, 'lit', -7)"
+0x087,unused,literal,1,"(0, 0, 0, 'lit', -8)"
+0x088,unused,literal,1,"(0, 0, 0, 'lit', -9)"
+0x089,unused,literal,1,"(0, 0, 0, 'lit', -10)"
+0x08a,unused,literal,1,"(0, 0, 0, 'lit', -11)"
+0x08b,unused,literal,1,"(0, 0, 0, 'lit', -12)"
+0x08c,unused,literal,1,"(0, 0, 0, 'lit', -13)"
+0x08d,unused,literal,1,"(0, 0, 0, 'lit', -14)"
+0x08e,unused,literal,1,"(0, 0, 0, 'lit', -15)"
+0x08f,unused,literal,1,"(0, 0, 0, 'lit', -16)"
+0x090,unused,literal,1,"(0, 1, 0, 'lit', -1)"
+0x091,unused,literal,1,"(0, 1, 0, 'lit', -2)"
+0x092,unused,literal,1,"(0, 1, 0, 'lit', -3)"
+0x093,unused,literal,1,"(0, 1, 0, 'lit', -4)"
+0x094,unused,literal,1,"(0, 1, 0, 'lit', -5)"
+0x095,unused,literal,1,"(0, 1, 0, 'lit', -6)"
+0x096,unused,literal,1,"(0, 1, 0, 'lit', -7)"
+0x097,unused,literal,1,"(0, 1, 0, 'lit', -8)"
+0x098,unused,literal,1,"(0, 1, 0, 'lit', -9)"
+0x099,unused,literal,1,"(0, 1, 0, 'lit', -10)"
+0x09a,unused,literal,1,"(0, 1, 0, 'lit', -11)"
+0x09b,unused,literal,1,"(0, 1, 0, 'lit', -12)"
+0x09c,unused,literal,1,"(0, 1, 0, 'lit', -13)"
+0x09d,unused,literal,1,"(0, 1, 0, 'lit', -14)"
+0x09e,unused,literal,1,"(0, 1, 0, 'lit', -15)"
+0x09f,unused,literal,1,"(0, 1, 0, 'lit', -16)"
+0x0a0,unused,literal,1,"(1, 0, 0, 'lit', -1)"
+0x0a1,unused,literal,1,"(1, 0, 0, 'lit', -2)"
+0x0a2,unused,literal,1,"(1, 0, 0, 'lit', -3)"
+0x0a3,unused,literal,1,"(1, 0, 0, 'lit', -4)"
+0x0a4,unused,literal,1,"(1, 0, 0, 'lit', -5)"
+0x0a5,unused,literal,1,"(1, 0, 0, 'lit', -6)"
+0x0a6,unused,literal,1,"(1, 0, 0, 'lit', -7)"
+0x0a7,unused,literal,1,"(1, 0, 0, 'lit', -8)"
+0x0a8,unused,literal,1,"(1, 0, 0, 'lit', -9)"
+0x0a9,unused,literal,1,"(1, 0, 0, 'lit', -10)"
+0x0aa,unused,literal,1,"(1, 0, 0, 'lit', -11)"
+0x0ab,unused,literal,1,"(1, 0, 0, 'lit', -12)"
+0x0ac,unused,literal,1,"(1, 0, 0, 'lit', -13)"
+0x0ad,unused,literal,1,"(1, 0, 0, 'lit', -14)"
+0x0ae,unused,literal,1,"(1, 0, 0, 'lit', -15)"
+0x0af,unused,literal,1,"(1, 0, 0, 'lit', -16)"
+0x0b0,unused,literal,1,"(1, 1, 0, 'lit', -1)"
+0x0b1,unused,literal,1,"(1, 1, 0, 'lit', -2)"
+0x0b2,unused,literal,1,"(1, 1, 0, 'lit', -3)"
+0x0b3,unused,literal,1,"(1, 1, 0, 'lit', -4)"
+0x0b4,unused,literal,1,"(1, 1, 0, 'lit', -5)"
+0x0b5,unused,literal,1,"(1, 1, 0, 'lit', -6)"
+0x0b6,unused,literal,1,"(1, 1, 0, 'lit', -7)"
+0x0b7,unused,literal,1,"(1, 1, 0, 'lit', -8)"
+0x0b8,unused,literal,1,"(1, 1, 0, 'lit', -9)"
+0x0b9,unused,literal,1,"(1, 1, 0, 'lit', -10)"
+0x0ba,unused,literal,1,"(1, 1, 0, 'lit', -11)"
+0x0bb,unused,literal,1,"(1, 1, 0, 'lit', -12)"
+0x0bc,unused,literal,1,"(1, 1, 0, 'lit', -13)"
+0x0bd,unused,literal,1,"(1, 1, 0, 'lit', -14)"
+0x0be,unused,literal,1,"(1, 1, 0, 'lit', -15)"
+0x0bf,unused,literal,1,"(1, 1, 0, 'lit', -16)"
+0x0c0,unused,literal,1,"(0, 0, 1, 'lit', -1)"
+0x0c1,unused,literal,1,"(0, 0, 1, 'lit', -2)"
+0x0c2,unused,literal,1,"(0, 0, 1, 'lit', -3)"
+0x0c3,unused,literal,1,"(0, 0, 1, 'lit', -4)"
+0x0c4,unused,literal,1,"(0, 0, 1, 'lit', -5)"
+0x0c5,unused,literal,1,"(0, 0, 1, 'lit', -6)"
+0x0c6,unused,literal,1,"(0, 0, 1, 'lit', -7)"
+0x0c7,unused,literal,1,"(0, 0, 1, 'lit', -8)"
+0x0c8,unused,literal,1,"(0, 0, 1, 'lit', -9)"
+0x0c9,unused,literal,1,"(0, 0, 1, 'lit', -10)"
+0x0ca,unused,literal,1,"(0, 0, 1, 'lit', -11)"
+0x0cb,unused,literal,1,"(0, 0, 1, 'lit', -12)"
+0x0cc,unused,literal,1,"(0, 0, 1, 'lit', -13)"
+0x0cd,unused,literal,1,"(0, 0, 1, 'lit', -14)"
+0x0ce,unused,literal,1,"(0, 0, 1, 'lit', -15)"
+0x0cf,unused,literal,1,"(0, 0, 1, 'lit', -16)"
+0x0d0,unused,literal,1,"(0, 1, 1, 'lit', -1)"
+0x0d1,unused,literal,1,"(0, 1, 1, 'lit', -2)"
+0x0d2,unused,literal,1,"(0, 1, 1, 'lit', -3)"
+0x0d3,unused,literal,1,"(0, 1, 1, 'lit', -4)"
+0x0d4,unused,literal,1,"(0, 1, 1, 'lit', -5)"
+0x0d5,unused,literal,1,"(0, 1, 1, 'lit', -6)"
+0x0d6,unused,literal,1,"(0, 1, 1, 'lit', -7)"
+0x0d7,unused,literal,1,"(0, 1, 1, 'lit', -8)"
+0x0d8,unused,literal,1,"(0, 1, 1, 'lit', -9)"
+0x0d9,unused,literal,1,"(0, 1, 1, 'lit', -10)"
+0x0da,unused,literal,1,"(0, 1, 1, 'lit', -11)"
+0x0db,unused,literal,1,"(0, 1, 1, 'lit', -12)"
+0x0dc,unused,literal,1,"(0, 1, 1, 'lit', -13)"
+0x0dd,unused,literal,1,"(0, 1, 1, 'lit', -14)"
+0x0de,unused,literal,1,"(0, 1, 1, 'lit', -15)"
+0x0df,unused,literal,1,"(0, 1, 1, 'lit', -16)"
+0x0e0,unused,literal,1,"(1, 0, 1, 'lit', -1)"
+0x0e1,unused,literal,1,"(1, 0, 1, 'lit', -2)"
+0x0e2,unused,literal,1,"(1, 0, 1, 'lit', -3)"
+0x0e3,unused,literal,1,"(1, 0, 1, 'lit', -4)"
+0x0e4,unused,literal,1,"(1, 0, 1, 'lit', -5)"
+0x0e5,unused,literal,1,"(1, 0, 1, 'lit', -6)"
+0x0e6,unused,literal,1,"(1, 0, 1, 'lit', -7)"
+0x0e7,unused,literal,1,"(1, 0, 1, 'lit', -8)"
+0x0e8,unused,literal,1,"(1, 0, 1, 'lit', -9)"
+0x0e9,unused,literal,1,"(1, 0, 1, 'lit', -10)"
+0x0ea,unused,literal,1,"(1, 0, 1, 'lit', -11)"
+0x0eb,unused,literal,1,"(1, 0, 1, 'lit', -12)"
+0x0ec,unused,literal,1,"(1, 0, 1, 'lit', -13)"
+0x0ed,unused,literal,1,"(1, 0, 1, 'lit', -14)"
+0x0ee,unused,literal,1,"(1, 0, 1, 'lit', -15)"
+0x0ef,unused,literal,1,"(1, 0, 1, 'lit', -16)"
+0x0f0,unused,literal,1,"(1, 1, 1, 'lit', -1)"
+0x0f1,unused,literal,1,"(1, 1, 1, 'lit', -2)"
+0x0f2,unused,literal,1,"(1, 1, 1, 'lit', -3)"
+0x0f3,unused,literal,1,"(1, 1, 1, 'lit', -4)"
+0x0f4,unused,literal,1,"(1, 1, 1, 'lit', -5)"
+0x0f5,unused,literal,1,"(1, 1, 1, 'lit', -6)"
+0x0f6,unused,literal,1,"(1, 1, 1, 'lit', -7)"
+0x0f7,unused,literal,1,"(1, 1, 1, 'lit', -8)"
+0x0f8,unused,literal,1,"(1, 1, 1, 'lit', -9)"
+0x0f9,unused,literal,1,"(1, 1, 1, 'lit', -10)"
+0x0fa,unused,literal,1,"(1, 1, 1, 'lit', -11)"
+0x0fb,unused,literal,1,"(1, 1, 1, 'lit', -12)"
+0x0fc,unused,literal,1,"(1, 1, 1, 'lit', -13)"
+0x0fd,unused,literal,1,"(1, 1, 1, 'lit', -14)"
+0x0fe,unused,literal,1,"(1, 1, 1, 'lit', -15)"
+0x0ff,unused,literal,1,"(1, 1, 1, 'lit', -16)"
+0x100,SS/vs/0,literal,1,"(0, 0, 0, 'lit', 31)"
+0x101,SS/wv/0,literal,1,"(0, 0, 0, 'lit', 30)"
+0x102,SS/vv/0,literal,1,"(0, 0, 0, 'lit', 29)"
+0x103,SS/vi/0,literal,1,"(0, 0, 0, 'lit', 28)"
+0x104,SS/vx/0,literal,1,"(0, 0, 0, 'lit', 27)"
+0x105,SS/wx/0,literal,1,"(0, 0, 0, 'lit', 26)"
+0x106,SS/wi/0,literal,1,"(0, 0, 0, 'lit', 25)"
+0x107,unused,literal,1,"(0, 0, 0, 'lit', 24)"
+0x108,SS/vs/1,literal,1,"(0, 0, 0, 'lit', 23)"
+0x109,SS/wv/1,literal,1,"(0, 0, 0, 'lit', 22)"
+0x10a,SS/vv/1,literal,1,"(0, 0, 0, 'lit', 21)"
+0x10b,SS/vi/1,literal,1,"(0, 0, 0, 'lit', 20)"
+0x10c,SS/vx/1,literal,1,"(0, 0, 0, 'lit', 19)"
+0x10d,SS/wx/1,literal,1,"(0, 0, 0, 'lit', 18)"
+0x10e,SS/wi/1,literal,1,"(0, 0, 0, 'lit', 17)"
+0x10f,unused,literal,1,"(0, 0, 0, 'lit', 16)"
+0x110,SU/vs/0,literal,1,"(0, 1, 0, 'lit', 31)"
+0x111,SU/wv/0,literal,1,"(0, 1, 0, 'lit', 30)"
+0x112,SU/vv/0,literal,1,"(0, 1, 0, 'lit', 29)"
+0x113,SU/vi/0,literal,1,"(0, 1, 0, 'lit', 28)"
+0x114,SU/vx/0,literal,1,"(0, 1, 0, 'lit', 27)"
+0x115,SU/wx/0,literal,1,"(0, 1, 0, 'lit', 26)"
+0x116,SU/wi/0,literal,1,"(0, 1, 0, 'lit', 25)"
+0x117,unused,literal,1,"(0, 1, 0, 'lit', 24)"
+0x118,SU/vs/1,literal,1,"(0, 1, 0, 'lit', 23)"
+0x119,SU/wv/1,literal,1,"(0, 1, 0, 'lit', 22)"
+0x11a,SU/vv/1,literal,1,"(0, 1, 0, 'lit', 21)"
+0x11b,SU/vi/1,literal,1,"(0, 1, 0, 'lit', 20)"
+0x11c,SU/vx/1,literal,1,"(0, 1, 0, 'lit', 19)"
+0x11d,SU/wx/1,literal,1,"(0, 1, 0, 'lit', 18)"
+0x11e,SU/wi/1,literal,1,"(0, 1, 0, 'lit', 17)"
+0x11f,unused,literal,1,"(0, 1, 0, 'lit', 16)"
+0x120,US/vs/0,literal,1,"(1, 0, 0, 'lit', 31)"
+0x121,US/wv/0,literal,1,"(1, 0, 0, 'lit', 30)"
+0x122,US/vv/0,literal,1,"(1, 0, 0, 'lit', 29)"
+0x123,US/vi/0,literal,1,"(1, 0, 0, 'lit', 28)"
+0x124,US/vx/0,literal,1,"(1, 0, 0, 'lit', 27)"
+0x125,US/wx/0,literal,1,"(1, 0, 0, 'lit', 26)"
+0x126,US/wi/0,literal,1,"(1, 0, 0, 'lit', 25)"
+0x127,unused,literal,1,"(1, 0, 0, 'lit', 24)"
+0x128,US/vs/1,literal,1,"(1, 0, 0, 'lit', 23)"
+0x129,US/wv/1,literal,1,"(1, 0, 0, 'lit', 22)"
+0x12a,US/vv/1,literal,1,"(1, 0, 0, 'lit', 21)"
+0x12b,US/vi/1,literal,1,"(1, 0, 0, 'lit', 20)"
+0x12c,US/vx/1,literal,1,"(1, 0, 0, 'lit', 19)"
+0x12d,US/wx/1,literal,1,"(1, 0, 0, 'lit', 18)"
+0x12e,US/wi/1,literal,1,"(1, 0, 0, 'lit', 17)"
+0x12f,unused,literal,1,"(1, 0, 0, 'lit', 16)"
+0x130,UU/vs/0,literal,1,"(1, 1, 0, 'lit', 31)"
+0x131,UU/wv/0,literal,1,"(1, 1, 0, 'lit', 30)"
+0x132,UU/vv/0,literal,1,"(1, 1, 0, 'lit', 29)"
+0x133,UU/vi/0,literal,1,"(1, 1, 0, 'lit', 28)"
+0x134,UU/vx/0,literal,1,"(1, 1, 0, 'lit', 27)"
+0x135,UU/wx/0,literal,1,"(1, 1, 0, 'lit', 26)"
+0x136,UU/wi/0,literal,1,"(1, 1, 0, 'lit', 25)"
+0x137,unused,literal,1,"(1, 1, 0, 'lit', 24)"
+0x138,UU/vs/1,literal,1,"(1, 1, 0, 'lit', 23)"
+0x139,UU/wv/1,literal,1,"(1, 1, 0, 'lit', 22)"
+0x13a,UU/vv/1,literal,1,"(1, 1, 0, 'lit', 21)"
+0x13b,UU/vi/1,literal,1,"(1, 1, 0, 'lit', 20)"
+0x13c,UU/vx/1,literal,1,"(1, 1, 0, 'lit', 19)"
+0x13d,UU/wx/1,literal,1,"(1, 1, 0, 'lit', 18)"
+0x13e,UU/wi/1,literal,1,"(1, 1, 0, 'lit', 17)"
+0x13f,unused,literal,1,"(1, 1, 0, 'lit', 16)"
+0x140,unused,literal,1,"(0, 0, 1, 'lit', 31)"
+0x141,unused,literal,1,"(0, 0, 1, 'lit', 30)"
+0x142,unused,literal,1,"(0, 0, 1, 'lit', 29)"
+0x143,unused,literal,1,"(0, 0, 1, 'lit', 28)"
+0x144,unused,literal,1,"(0, 0, 1, 'lit', 27)"
+0x145,unused,literal,1,"(0, 0, 1, 'lit', 26)"
+0x146,unused,literal,1,"(0, 0, 1, 'lit', 25)"
+0x147,unused,literal,1,"(0, 0, 1, 'lit', 24)"
+0x148,unused,literal,1,"(0, 0, 1, 'lit', 23)"
+0x149,unused,literal,1,"(0, 0, 1, 'lit', 22)"
+0x14a,unused,literal,1,"(0, 0, 1, 'lit', 21)"
+0x14b,unused,literal,1,"(0, 0, 1, 'lit', 20)"
+0x14c,unused,literal,1,"(0, 0, 1, 'lit', 19)"
+0x14d,unused,literal,1,"(0, 0, 1, 'lit', 18)"
+0x14e,unused,literal,1,"(0, 0, 1, 'lit', 17)"
+0x14f,unused,literal,1,"(0, 0, 1, 'lit', 16)"
+0x150,unused,literal,1,"(0, 1, 1, 'lit', 31)"
+0x151,unused,literal,1,"(0, 1, 1, 'lit', 30)"
+0x152,unused,literal,1,"(0, 1, 1, 'lit', 29)"
+0x153,unused,literal,1,"(0, 1, 1, 'lit', 28)"
+0x154,unused,literal,1,"(0, 1, 1, 'lit', 27)"
+0x155,unused,literal,1,"(0, 1, 1, 'lit', 26)"
+0x156,unused,literal,1,"(0, 1, 1, 'lit', 25)"
+0x157,unused,literal,1,"(0, 1, 1, 'lit', 24)"
+0x158,unused,literal,1,"(0, 1, 1, 'lit', 23)"
+0x159,unused,literal,1,"(0, 1, 1, 'lit', 22)"
+0x15a,unused,literal,1,"(0, 1, 1, 'lit', 21)"
+0x15b,unused,literal,1,"(0, 1, 1, 'lit', 20)"
+0x15c,unused,literal,1,"(0, 1, 1, 'lit', 19)"
+0x15d,unused,literal,1,"(0, 1, 1, 'lit', 18)"
+0x15e,unused,literal,1,"(0, 1, 1, 'lit', 17)"
+0x15f,unused,literal,1,"(0, 1, 1, 'lit', 16)"
+0x160,unused,literal,1,"(1, 0, 1, 'lit', 31)"
+0x161,unused,literal,1,"(1, 0, 1, 'lit', 30)"
+0x162,unused,literal,1,"(1, 0, 1, 'lit', 29)"
+0x163,unused,literal,1,"(1, 0, 1, 'lit', 28)"
+0x164,unused,literal,1,"(1, 0, 1, 'lit', 27)"
+0x165,unused,literal,1,"(1, 0, 1, 'lit', 26)"
+0x166,unused,literal,1,"(1, 0, 1, 'lit', 25)"
+0x167,unused,literal,1,"(1, 0, 1, 'lit', 24)"
+0x168,unused,literal,1,"(1, 0, 1, 'lit', 23)"
+0x169,unused,literal,1,"(1, 0, 1, 'lit', 22)"
+0x16a,unused,literal,1,"(1, 0, 1, 'lit', 21)"
+0x16b,unused,literal,1,"(1, 0, 1, 'lit', 20)"
+0x16c,unused,literal,1,"(1, 0, 1, 'lit', 19)"
+0x16d,unused,literal,1,"(1, 0, 1, 'lit', 18)"
+0x16e,unused,literal,1,"(1, 0, 1, 'lit', 17)"
+0x16f,unused,literal,1,"(1, 0, 1, 'lit', 16)"
+0x170,unused,literal,1,"(1, 1, 1, 'lit', 31)"
+0x171,unused,literal,1,"(1, 1, 1, 'lit', 30)"
+0x172,unused,literal,1,"(1, 1, 1, 'lit', 29)"
+0x173,unused,literal,1,"(1, 1, 1, 'lit', 28)"
+0x174,unused,literal,1,"(1, 1, 1, 'lit', 27)"
+0x175,unused,literal,1,"(1, 1, 1, 'lit', 26)"
+0x176,unused,literal,1,"(1, 1, 1, 'lit', 25)"
+0x177,unused,literal,1,"(1, 1, 1, 'lit', 24)"
+0x178,unused,literal,1,"(1, 1, 1, 'lit', 23)"
+0x179,unused,literal,1,"(1, 1, 1, 'lit', 22)"
+0x17a,unused,literal,1,"(1, 1, 1, 'lit', 21)"
+0x17b,unused,literal,1,"(1, 1, 1, 'lit', 20)"
+0x17c,unused,literal,1,"(1, 1, 1, 'lit', 19)"
+0x17d,unused,literal,1,"(1, 1, 1, 'lit', 18)"
+0x17e,unused,literal,1,"(1, 1, 1, 'lit', 17)"
+0x17f,unused,literal,1,"(1, 1, 1, 'lit', 16)"
+0x180,unused,literal,1,"(0, 0, 0, 'lit', 15)"
+0x181,unused,literal,1,"(0, 0, 0, 'lit', 14)"
+0x182,unused,literal,1,"(0, 0, 0, 'lit', 13)"
+0x183,unused,literal,1,"(0, 0, 0, 'lit', 12)"
+0x184,unused,literal,1,"(0, 0, 0, 'lit', 11)"
+0x185,unused,literal,1,"(0, 0, 0, 'lit', 10)"
+0x186,unused,literal,1,"(0, 0, 0, 'lit', 9)"
+0x187,unused,literal,1,"(0, 0, 0, 'lit', 8)"
+0x188,unused,literal,1,"(0, 0, 0, 'lit', 7)"
+0x189,unused,literal,1,"(0, 0, 0, 'lit', 6)"
+0x18a,unused,literal,1,"(0, 0, 0, 'lit', 5)"
+0x18b,unused,literal,1,"(0, 0, 0, 'lit', 4)"
+0x18c,unused,literal,1,"(0, 0, 0, 'lit', 3)"
+0x18d,unused,literal,1,"(0, 0, 0, 'lit', 2)"
+0x18e,unused,literal,1,"(0, 0, 0, 'lit', 1)"
+0x18f,unused,literal,1,"(0, 0, 0, 'lit', 0)"
+0x190,unused,literal,1,"(0, 1, 0, 'lit', 15)"
+0x191,unused,literal,1,"(0, 1, 0, 'lit', 14)"
+0x192,unused,literal,1,"(0, 1, 0, 'lit', 13)"
+0x193,unused,literal,1,"(0, 1, 0, 'lit', 12)"
+0x194,unused,literal,1,"(0, 1, 0, 'lit', 11)"
+0x195,unused,literal,1,"(0, 1, 0, 'lit', 10)"
+0x196,unused,literal,1,"(0, 1, 0, 'lit', 9)"
+0x197,unused,literal,1,"(0, 1, 0, 'lit', 8)"
+0x198,unused,literal,1,"(0, 1, 0, 'lit', 7)"
+0x199,unused,literal,1,"(0, 1, 0, 'lit', 6)"
+0x19a,unused,literal,1,"(0, 1, 0, 'lit', 5)"
+0x19b,unused,literal,1,"(0, 1, 0, 'lit', 4)"
+0x19c,unused,literal,1,"(0, 1, 0, 'lit', 3)"
+0x19d,unused,literal,1,"(0, 1, 0, 'lit', 2)"
+0x19e,unused,literal,1,"(0, 1, 0, 'lit', 1)"
+0x19f,unused,literal,1,"(0, 1, 0, 'lit', 0)"
+0x1a0,unused,literal,1,"(1, 0, 0, 'lit', 15)"
+0x1a1,unused,literal,1,"(1, 0, 0, 'lit', 14)"
+0x1a2,unused,literal,1,"(1, 0, 0, 'lit', 13)"
+0x1a3,unused,literal,1,"(1, 0, 0, 'lit', 12)"
+0x1a4,unused,literal,1,"(1, 0, 0, 'lit', 11)"
+0x1a5,unused,literal,1,"(1, 0, 0, 'lit', 10)"
+0x1a6,unused,literal,1,"(1, 0, 0, 'lit', 9)"
+0x1a7,unused,literal,1,"(1, 0, 0, 'lit', 8)"
+0x1a8,unused,literal,1,"(1, 0, 0, 'lit', 7)"
+0x1a9,unused,literal,1,"(1, 0, 0, 'lit', 6)"
+0x1aa,unused,literal,1,"(1, 0, 0, 'lit', 5)"
+0x1ab,unused,literal,1,"(1, 0, 0, 'lit', 4)"
+0x1ac,unused,literal,1,"(1, 0, 0, 'lit', 3)"
+0x1ad,unused,literal,1,"(1, 0, 0, 'lit', 2)"
+0x1ae,unused,literal,1,"(1, 0, 0, 'lit', 1)"
+0x1af,unused,literal,1,"(1, 0, 0, 'lit', 0)"
+0x1b0,unused,literal,1,"(1, 1, 0, 'lit', 15)"
+0x1b1,unused,literal,1,"(1, 1, 0, 'lit', 14)"
+0x1b2,unused,literal,1,"(1, 1, 0, 'lit', 13)"
+0x1b3,unused,literal,1,"(1, 1, 0, 'lit', 12)"
+0x1b4,unused,literal,1,"(1, 1, 0, 'lit', 11)"
+0x1b5,unused,literal,1,"(1, 1, 0, 'lit', 10)"
+0x1b6,unused,literal,1,"(1, 1, 0, 'lit', 9)"
+0x1b7,unused,literal,1,"(1, 1, 0, 'lit', 8)"
+0x1b8,unused,literal,1,"(1, 1, 0, 'lit', 7)"
+0x1b9,unused,literal,1,"(1, 1, 0, 'lit', 6)"
+0x1ba,unused,literal,1,"(1, 1, 0, 'lit', 5)"
+0x1bb,unused,literal,1,"(1, 1, 0, 'lit', 4)"
+0x1bc,unused,literal,1,"(1, 1, 0, 'lit', 3)"
+0x1bd,unused,literal,1,"(1, 1, 0, 'lit', 2)"
+0x1be,unused,literal,1,"(1, 1, 0, 'lit', 1)"
+0x1bf,unused,literal,1,"(1, 1, 0, 'lit', 0)"
+0x1c0,unused,literal,1,"(0, 0, 1, 'lit', 15)"
+0x1c1,unused,literal,1,"(0, 0, 1, 'lit', 14)"
+0x1c2,unused,literal,1,"(0, 0, 1, 'lit', 13)"
+0x1c3,unused,literal,1,"(0, 0, 1, 'lit', 12)"
+0x1c4,unused,literal,1,"(0, 0, 1, 'lit', 11)"
+0x1c5,unused,literal,1,"(0, 0, 1, 'lit', 10)"
+0x1c6,unused,literal,1,"(0, 0, 1, 'lit', 9)"
+0x1c7,unused,literal,1,"(0, 0, 1, 'lit', 8)"
+0x1c8,unused,literal,1,"(0, 0, 1, 'lit', 7)"
+0x1c9,unused,literal,1,"(0, 0, 1, 'lit', 6)"
+0x1ca,unused,literal,1,"(0, 0, 1, 'lit', 5)"
+0x1cb,unused,literal,1,"(0, 0, 1, 'lit', 4)"
+0x1cc,unused,literal,1,"(0, 0, 1, 'lit', 3)"
+0x1cd,unused,literal,1,"(0, 0, 1, 'lit', 2)"
+0x1ce,unused,literal,1,"(0, 0, 1, 'lit', 1)"
+0x1cf,unused,unreachable_zero,1,
+0x1d0,unused,literal,1,"(0, 1, 1, 'lit', 15)"
+0x1d1,unused,literal,1,"(0, 1, 1, 'lit', 14)"
+0x1d2,unused,literal,1,"(0, 1, 1, 'lit', 13)"
+0x1d3,unused,literal,1,"(0, 1, 1, 'lit', 12)"
+0x1d4,unused,literal,1,"(0, 1, 1, 'lit', 11)"
+0x1d5,unused,literal,1,"(0, 1, 1, 'lit', 10)"
+0x1d6,unused,literal,1,"(0, 1, 1, 'lit', 9)"
+0x1d7,unused,literal,1,"(0, 1, 1, 'lit', 8)"
+0x1d8,unused,literal,1,"(0, 1, 1, 'lit', 7)"
+0x1d9,unused,literal,1,"(0, 1, 1, 'lit', 6)"
+0x1da,unused,literal,1,"(0, 1, 1, 'lit', 5)"
+0x1db,unused,literal,1,"(0, 1, 1, 'lit', 4)"
+0x1dc,unused,literal,1,"(0, 1, 1, 'lit', 3)"
+0x1dd,unused,literal,1,"(0, 1, 1, 'lit', 2)"
+0x1de,unused,literal,1,"(0, 1, 1, 'lit', 1)"
+0x1df,unused,unreachable_zero,1,
+0x1e0,unused,literal,1,"(1, 0, 1, 'lit', 15)"
+0x1e1,unused,literal,1,"(1, 0, 1, 'lit', 14)"
+0x1e2,unused,literal,1,"(1, 0, 1, 'lit', 13)"
+0x1e3,unused,literal,1,"(1, 0, 1, 'lit', 12)"
+0x1e4,unused,literal,1,"(1, 0, 1, 'lit', 11)"
+0x1e5,unused,literal,1,"(1, 0, 1, 'lit', 10)"
+0x1e6,unused,literal,1,"(1, 0, 1, 'lit', 9)"
+0x1e7,unused,literal,1,"(1, 0, 1, 'lit', 8)"
+0x1e8,unused,literal,1,"(1, 0, 1, 'lit', 7)"
+0x1e9,unused,literal,1,"(1, 0, 1, 'lit', 6)"
+0x1ea,unused,literal,1,"(1, 0, 1, 'lit', 5)"
+0x1eb,unused,literal,1,"(1, 0, 1, 'lit', 4)"
+0x1ec,unused,literal,1,"(1, 0, 1, 'lit', 3)"
+0x1ed,unused,literal,1,"(1, 0, 1, 'lit', 2)"
+0x1ee,unused,literal,1,"(1, 0, 1, 'lit', 1)"
+0x1ef,unused,unreachable_zero,1,
+0x1f0,unused,literal,1,"(1, 1, 1, 'lit', 15)"
+0x1f1,unused,literal,1,"(1, 1, 1, 'lit', 14)"
+0x1f2,unused,literal,1,"(1, 1, 1, 'lit', 13)"
+0x1f3,unused,literal,1,"(1, 1, 1, 'lit', 12)"
+0x1f4,unused,literal,1,"(1, 1, 1, 'lit', 11)"
+0x1f5,unused,literal,1,"(1, 1, 1, 'lit', 10)"
+0x1f6,unused,literal,1,"(1, 1, 1, 'lit', 9)"
+0x1f7,unused,literal,1,"(1, 1, 1, 'lit', 8)"
+0x1f8,unused,literal,1,"(1, 1, 1, 'lit', 7)"
+0x1f9,unused,literal,1,"(1, 1, 1, 'lit', 6)"
+0x1fa,unused,literal,1,"(1, 1, 1, 'lit', 5)"
+0x1fb,unused,literal,1,"(1, 1, 1, 'lit', 4)"
+0x1fc,unused,literal,1,"(1, 1, 1, 'lit', 3)"
+0x1fd,unused,literal,1,"(1, 1, 1, 'lit', 2)"
+0x1fe,unused,literal,1,"(1, 1, 1, 'lit', 1)"
+0x1ff,dummy,dummy,0,

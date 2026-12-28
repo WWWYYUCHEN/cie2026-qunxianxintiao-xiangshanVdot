@@ -1,0 +1,28 @@
+{
+  "scope": "Isolated xvdot_exec helper, stubbed registers and CSRs, no CPU or DiffTest",
+  "seed": 657033,
+  "decode": {
+    "dot_patterns": 7,
+    "other_patterns": 28,
+    "overlaps": 0
+  },
+  "compiler": "gcc (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 16.2.0",
+  "cases": {
+    "controls": 92160,
+    "extremes": 6272,
+    "all_masked": 56,
+    "illegal": 556,
+    "legal_alias": 28,
+    "legal_mask_dest": 28,
+    "all_imm5": 512,
+    "all_x8": 8192
+  },
+  "signs": {
+    "UU": 26951,
+    "US": 26951,
+    "SU": 26951,
+    "SS": 26951
+  },
+  "total": 107804,
+  "basic_configs": 368
+}

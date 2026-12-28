@@ -1,0 +1,32 @@
+[
+  {
+    "tag": "S9_VIMacU",
+    "extra_ff_per_pin": 0.0,
+    "worst": "RR",
+    "delay_ps": "4265.29",
+    "start": "vimacs_0.sewS1_oneHot[0]",
+    "end": "_vimacs_1_productBus[127].D",
+    "cap_viol": 0,
+    "slew_viol": 0,
+    "IR_ps": "1777.36",
+    "RR_ps": "4265.29",
+    "RO_ps": "2666.24",
+    "IO_ps": "1107.84",
+    "netlist_json_sha256": "81b2673a56c3ee220a2cf6b3515d8becbbaad2ad6180a71f21c2978afc7ce758"
+  },
+  {
+    "tag": "S9_VIMacU",
+    "extra_ff_per_pin": 0.5,
+    "worst": "RR",
+    "delay_ps": "4911.14",
+    "start": "vimacs_0.sewS1_oneHot[1]",
+    "end": "_vimacs_1_productBus[122].D",
+    "cap_viol": 12,
+    "slew_viol": 0,
+    "IR_ps": "2066.23",
+    "RR_ps": "4911.14",
+    "RO_ps": "2973.59",
+    "IO_ps": "1269.25",
+    "netlist_json_sha256": "81b2673a56c3ee220a2cf6b3515d8becbbaad2ad6180a71f21c2978afc7ce758"
+  }
+]

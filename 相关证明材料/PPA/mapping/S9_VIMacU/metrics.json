@@ -1,0 +1,33 @@
+{
+  "name": "S9_VIMacU",
+  "group": "Sign9 module",
+  "top": "VIMacU",
+  "files": 11,
+  "area_um2": 96601.358,
+  "comb_area_um2": 75547.192,
+  "seq_area_um2": 21054.166,
+  "kge": 121.054,
+  "total_cells": 71709,
+  "comb_cells": 67172,
+  "seq_ff": 4537,
+  "abc_delay_ps": 4120.11,
+  "abc_delay_ns": 4.1201,
+  "elapsed_s": 65.75,
+  "yosys_version": "Yosys 0.68+136 (git sha1 c30457480-dirty, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)\",",
+  "pdk": "NangateOpenCellLibrary_typical (45nm, NAND2_X1=0.798 um2)",
+  "rtl_sha256": {
+    "ByteMaskTailGen.sv": "effbf95047e8c37d4f1533e5920e5f518574015e5c2c9df9186be5116209a506",
+    "E8Lane.sv": "1dfe1821afd174abf4f5d276446df8bba9f3cfe74c460c0ffa1a10bffa982e02",
+    "E8Reducer.sv": "ffbb56e1dda7f617ca1d0792d3af31ce86a59fee94467285e3911eb214204711",
+    "MaskExtractor.sv": "8085f1d0ce0e90fd783e62e4663dbcd84ce2b8d28ab1628d5f18927b4c5e7adf",
+    "Mgu.sv": "cd54eeeed6220215c40493877ebe52efc04c3f9785f702cf646aa8789fdbf10c",
+    "SharedMac64.sv": "5081bb90ded1e1bbde6bd442b4d3553955d75b4ba9746ddcef27a8b3228a7d02",
+    "UIntToContLow0s.sv": "fc473dde42be7e2c0d114d7727c54e7414b753eca85f70de0ccf5de864f42e97",
+    "UIntToContLow1s.sv": "1196c703297a97a4a1888870be786b96439b7221d0fe7ab8a015169ab7e0bb49",
+    "VIMacSrcTypeModule.sv": "a01995c786140816124f63cecdc4cc39202ea95141547182c65c6d63285ee268",
+    "VIMacU.sv": "6747e200f863ceb7a3e9450d1172a2f012992450fa51f39faf1cd8fc742f6498",
+    "VecDataSplitModule.sv": "f757b9ef5de4a94c2f4f7798d59487540674fb156a163af32db91a909a0247a6"
+  },
+  "cells_json": "runs/S9_VIMacU/cells.json",
+  "netlist": "81b2673a56c3ee220a2cf6b3515d8becbbaad2ad6180a71f21c2978afc7ce758"
+}

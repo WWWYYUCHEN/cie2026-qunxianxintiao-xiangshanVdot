@@ -1,0 +1,18 @@
+ABC: WireLoad = "none"  Gates =    941 (  6.5 %)   Cap =  3.7 ff (  4.7 %)   Area =     1148.85 ( 87.6 %)   Delay =   605.04 ps  ( 52.8 %)               
+ABC: Path  0 --       1 : 0    2 pi       A =   0.00  Df =  17.4   -6.5 ps  S =  18.3 ps  Cin =  0.0 ff  Cout =   6.8 ff  Cmax =   0.0 ff  G =    0  
+ABC: Path  1 --     223 : 1   10 BUF_X4   A =   1.86  Df =  53.0  -10.2 ps  S =  17.6 ps  Cin =  3.2 ff  Cout =  25.5 ff  Cmax = 242.3 ff  G =  762  
+ABC: Path  2 --     672 : 3    3 MUX2_X1  A =   1.86  Df = 113.5   -7.3 ps  S =  14.2 ps  Cin =  1.2 ff  Cout =   4.2 ff  Cmax =  60.5 ff  G =  326  
+ABC: Path  3 --     674 : 4    3 AOI22_X1 A =   1.33  Df = 165.7  -25.2 ps  S =  40.1 ps  Cin =  1.6 ff  Cout =   5.0 ff  Cmax =  24.6 ff  G =  299  
+ABC: Path  4 --     713 : 3    2 OR3_X2   A =   1.60  Df = 215.2  -12.0 ps  S =  12.3 ps  Cin =  1.6 ff  Cout =   3.3 ff  Cmax = 121.2 ff  G =  195  
+ABC: Path  5 --     721 : 3    3 AND3_X2  A =   1.60  Df = 248.5   -1.8 ps  S =  13.9 ps  Cin =  1.6 ff  Cout =   6.8 ff  Cmax = 120.5 ff  G =  382  
+ABC: Path  6 --     773 : 2    1 NOR2_X2  A =   1.33  Df = 279.6   -6.1 ps  S =  17.7 ps  Cin =  3.1 ff  Cout =   4.3 ff  Cmax =  53.4 ff  G =  136  
+ABC: Path  7 --     774 : 2    2 XOR2_X2  A =   2.39  Df = 332.3   -7.1 ps  S =  25.5 ps  Cin =  4.4 ff  Cout =   4.0 ff  Cmax =  50.5 ff  G =   91  
+ABC: Path  8 --     776 : 2    2 XOR2_X1  A =   1.60  Df = 392.0   -6.8 ps  S =  32.2 ps  Cin =  2.3 ff  Cout =   3.9 ff  Cmax =  25.3 ff  G =  162  
+ABC: Path  9 --     830 : 2    2 XNOR2_X1 A =   1.60  Df = 438.4   -1.1 ps  S =  29.4 ps  Cin =  2.3 ff  Cout =   4.0 ff  Cmax =  26.0 ff  G =  169  
+ABC: Path 10 --     831 : 2    2 XOR2_X1  A =   1.60  Df = 499.2   -3.7 ps  S =  30.0 ps  Cin =  2.3 ff  Cout =   3.3 ff  Cmax =  25.3 ff  G =  140  
+ABC: Path 11 --     836 : 3    1 OR3_X2   A =   1.60  Df = 573.5  -47.6 ps  S =  11.4 ps  Cin =  1.6 ff  Cout =   1.7 ff  Cmax = 121.2 ff  G =  102  
+ABC: Path 12 --     837 : 2    1 AND2_X2  A =   1.33  Df = 605.0  -44.0 ps  S =   9.3 ps  Cin =  1.6 ff  Cout =   3.9 ff  Cmax = 120.8 ff  G =  238  
+ABC: Start-point = pi0 (\io_wide).  End-point = po14 (\io_pair_0 [10]).
+   Chip area for module '\E8Lane': 1148.854000
+End of script. Logfile hash: 03f3df4675
+Yosys 0.68+136 (git sha1 c30457480-dirty, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)

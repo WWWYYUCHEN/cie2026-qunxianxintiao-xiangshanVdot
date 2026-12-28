@@ -1,0 +1,10 @@
+{
+  "tag": "S9_VFEX0",
+  "unit": "ExeUnit",
+  "netlist": "91cdd8f09bc6fc28270dccc0e62f37d2461aed8a53c7b10615721d4d01287cc5",
+  "verilog": "30fe601130e0c559dee6773ba2d3649998483fe28307096fb791d8bceac0b308",
+  "gzip": "346813582610bbe635e5ee330a37bef854bb4e568e3e99cd73d96ff310054798",
+  "cells": 241364,
+  "library": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "area": 328517.182001
+}

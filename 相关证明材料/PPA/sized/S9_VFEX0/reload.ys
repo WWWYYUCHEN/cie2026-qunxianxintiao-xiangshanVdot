@@ -1,0 +1,9 @@
+read_json cells.json
+hierarchy -top ExeUnit
+write_verilog -noexpr -noattr -nodec vfex0.v
+design -reset
+read_liberty -lib library.lib
+read_verilog vfex0.v
+hierarchy -top ExeUnit -check
+check -assert -mapped
+tee -o reload.json stat -liberty library.lib -top ExeUnit -json

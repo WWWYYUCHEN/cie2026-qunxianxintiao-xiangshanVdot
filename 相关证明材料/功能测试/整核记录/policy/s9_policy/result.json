@@ -1,0 +1,18 @@
+{
+  "program": "s9_policy",
+  "binaries": {},
+  "standalone_nemu": "PASS",
+  "legal": 16,
+  "traps": 3,
+  "signs": {
+    "us": 16
+  },
+  "skips": 0,
+  "checked_returns": 16,
+  "accepted_slices": 16,
+  "forwarded": 0,
+  "equal_snapshots": 16,
+  "checked_last_snapshots": 16,
+  "rtl_difftest": "PASS",
+  "cycles": 10732
+}

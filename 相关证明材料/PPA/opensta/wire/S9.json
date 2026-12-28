@@ -1,0 +1,11 @@
+{
+  "variant": "S9",
+  "code": 0,
+  "ok": true,
+  "sha256": "c81442fed10794abfd4039840314ef363bb37e469f9ff631a8b25d2de14b1e48",
+  "inputs": "c522ee54893efc76b3c406307a18b18842ea8e7e89822db097cfffdc7e568261",
+  "sta": "9630070fdbcfd2a92a9d0dc6b6e5480f7be8e216b720f1fb32f447fb4cedc2ff",
+  "version": "2.0.17",
+  "mode": "wire",
+  "max_rss_kib": 479512
+}

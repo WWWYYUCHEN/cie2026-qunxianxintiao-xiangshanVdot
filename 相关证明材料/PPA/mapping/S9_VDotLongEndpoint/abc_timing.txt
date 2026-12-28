@@ -1,0 +1,12 @@
+ABC: WireLoad = "none"  Gates =   1291 ( 10.1 %)   Cap =  3.2 ff (  6.0 %)   Area =     2669.04 ( 89.9 %)   Delay =   262.46 ps  ( 45.9 %)               
+ABC: Path  0 --    1747 : 0    1 pi      A =   0.00  Df =   9.0   -2.4 ps  S =  10.7 ps  Cin =  0.0 ff  Cout =   3.4 ff  Cmax =   0.0 ff  G =    0  
+ABC: Path  1 --    2907 : 3    2 OR3_X4  A =   2.93  Df =  79.5  -39.5 ps  S =  12.3 ps  Cin =  3.2 ff  Cout =   7.4 ff  Cmax = 242.3 ff  G =  229  
+ABC: Path  2 --    2908 : 2    1 AND2_X4 A =   2.39  Df = 117.5  -34.9 ps  S =  19.0 ps  Cin =  3.2 ff  Cout =  26.7 ff  Cmax = 241.7 ff  G =  774  
+ABC: Path  3 --    2909 : 1   10 BUF_X32 A =  13.03  Df = 148.1  -32.1 ps  S =  14.8 ps  Cin = 25.1 ff  Cout = 153.0 ff  Cmax =1904.3 ff  G =  573  
+ABC: Path  4 --    2944 : 1   10 BUF_X32 A =  13.03  Df = 176.5  -30.5 ps  S =  12.6 ps  Cin = 25.1 ff  Cout = 124.1 ff  Cmax =1904.3 ff  G =  465  
+ABC: Path  5 --    2945 : 1   10 BUF_X16 A =   6.65  Df = 200.3  -32.5 ps  S =   6.2 ps  Cin = 11.7 ff  Cout =  19.2 ff  Cmax = 965.6 ff  G =  159  
+ABC: Path  6 --    2946 : 3    1 MUX2_X1 A =   1.86  Df = 262.5  -40.9 ps  S =  13.6 ps  Cin =  1.2 ff  Cout =   3.9 ff  Cmax =  60.5 ff  G =  315  
+ABC: Start-point = pi1746 ($auto$dfflibmap.cc:468:dfflibmap$3630).  End-point = po30 ($auto$rtlil.cc:3497:MuxGate$1376).
+   Chip area for module '\VDotLongEndpoint': 7898.072000
+End of script. Logfile hash: a85bc8a3a6
+Yosys 0.68+136 (git sha1 c30457480-dirty, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)

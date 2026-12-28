@@ -1,0 +1,23 @@
+ABC: WireLoad = "none"  Gates =   1485 ( 37.6 %)   Cap =  4.0 ff (  3.7 %)   Area =     1687.50 ( 87.3 %)   Delay =   792.68 ps  ( 14.9 %)               
+ABC: Path  0 --     238 : 0    1 pi        A =   0.00  Df =  16.9   -6.3 ps  S =  17.9 ps  Cin =  0.0 ff  Cout =   6.6 ff  Cmax =   0.0 ff  G =    0  
+ABC: Path  1 --     848 : 1   10 BUF_X8    A =   3.46  Df =  49.3   -8.3 ps  S =  14.3 ps  Cin =  6.2 ff  Cout =  38.6 ff  Cmax = 484.0 ff  G =  599  
+ABC: Path  2 --     879 : 1    7 INV_X8    A =   2.39  Df =  59.6   -3.9 ps  S =   8.4 ps  Cin = 11.3 ff  Cout =  18.4 ff  Cmax = 485.2 ff  G =  156  
+ABC: Path  3 --     880 : 2    3 NOR2_X4   A =   2.39  Df =  90.0  -24.2 ps  S =  18.8 ps  Cin =  6.3 ff  Cout =   9.7 ff  Cmax = 106.8 ff  G =  147  
+ABC: Path  4 --     881 : 1   10 BUF_X8    A =   3.46  Df = 115.9  -25.9 ps  S =   8.4 ps  Cin =  6.2 ff  Cout =  17.2 ff  Cmax = 484.0 ff  G =  264  
+ABC: Path  5 --    1033 : 6    1 AOI222_X2 A =   3.72  Df = 167.8  -31.6 ps  S =  42.0 ps  Cin =  3.0 ff  Cout =   1.7 ff  Cmax =  25.6 ff  G =   51  
+ABC: Path  6 --    1036 : 4    1 AOI22_X1  A =   1.33  Df = 190.9  -12.4 ps  S =  27.6 ps  Cin =  1.6 ff  Cout =   2.4 ff  Cmax =  24.6 ff  G =  151  
+ABC: Path  7 --    1037 : 2    1 XOR2_X1   A =   1.60  Df = 250.7  -14.2 ps  S =  30.0 ps  Cin =  2.3 ff  Cout =   3.4 ff  Cmax =  25.3 ff  G =  130  
+ABC: Path  8 --    1064 : 3    2 OR3_X4    A =   2.93  Df = 311.2  -44.3 ps  S =  12.8 ps  Cin =  3.2 ff  Cout =   9.6 ff  Cmax = 242.3 ff  G =  287  
+ABC: Path  9 --    1102 : 4    2 OR4_X4    A =   3.46  Df = 415.8  -46.2 ps  S =  16.2 ps  Cin =  3.3 ff  Cout =   7.4 ff  Cmax = 241.7 ff  G =  222  
+ABC: Path 10 --    1103 : 4    9 OAI22_X4  A =   4.52  Df = 464.3  -72.6 ps  S =  32.4 ps  Cin =  6.2 ff  Cout =   8.5 ff  Cmax =  92.5 ff  G =  133  
+ABC: Path 11 --    1116 : 3    1 MUX2_X1   A =   1.86  Df = 506.1  -14.0 ps  S =   9.9 ps  Cin =  1.2 ff  Cout =   1.5 ff  Cmax =  60.5 ff  G =  122  
+ABC: Path 12 --    1151 : 4    1 NAND4_X1  A =   1.33  Df = 533.1  -19.7 ps  S =  19.9 ps  Cin =  1.6 ff  Cout =   3.1 ff  Cmax =  56.0 ff  G =  185  
+ABC: Path 13 --    1172 : 3    2 OAI21_X2  A =   1.86  Df = 568.2  -14.7 ps  S =  22.2 ps  Cin =  3.1 ff  Cout =   4.9 ff  Cmax =  52.1 ff  G =  154  
+ABC: Path 14 --    1530 : 4    8 AND4_X4   A =   3.46  Df = 656.1  -52.2 ps  S =  36.6 ps  Cin =  3.3 ff  Cout =  53.7 ff  Cmax = 241.1 ff  G = 1553  
+ABC: Path 15 --    1540 : 3    5 AND3_X4   A =   2.93  Df = 711.2  -65.2 ps  S =  17.6 ps  Cin =  3.2 ff  Cout =  18.9 ff  Cmax = 241.1 ff  G =  557  
+ABC: Path 16 --    1541 : 1   10 BUF_X8    A =   3.46  Df = 737.5  -64.9 ps  S =   8.9 ps  Cin =  6.2 ff  Cout =  19.2 ff  Cmax = 484.0 ff  G =  300  
+ABC: Path 17 --    1542 : 3    1 MUX2_X1   A =   1.86  Df = 792.7  -57.6 ps  S =  13.6 ps  Cin =  1.2 ff  Cout =   3.9 ff  Cmax =  60.5 ff  G =  315  
+ABC: Start-point = pi237 (\io_route_slot [1]).  End-point = po4 ($auto$rtlil.cc:3497:MuxGate$4663).
+   Chip area for module '\E8Grant': 3240.944000
+End of script. Logfile hash: 03a27fb8f5
+Yosys 0.68+136 (git sha1 c30457480-dirty, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
